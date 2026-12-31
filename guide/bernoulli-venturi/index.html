@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>베르누이 방정식: 조건과 벤투리관 계산 예제 | 우산스펙</title>
+<meta name="description" content="베르누이 방정식은 압력수두, 속도수두, 위치수두의 합이 일정하다는 식입니다. 네 가지 조건과 벤투리관 압력차 30kPa 예제를 풀이합니다.">
+<link rel="canonical" href="https://usannote.com/usanspec/guide/bernoulli-venturi/">
+<link rel="icon" type="image/svg+xml" href="https://usannote.com/usanspec/assets/icon.svg">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B172B">
+<meta property="og:type" content="article"><meta property="og:site_name" content="우산스펙"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="베르누이 방정식: 조건과 벤투리관 계산 예제"><meta property="og:description" content="베르누이 방정식은 압력수두, 속도수두, 위치수두의 합이 일정하다는 식입니다. 네 가지 조건과 벤투리관 압력차 30kPa 예제를 풀이합니다.">
+<meta property="og:url" content="https://usannote.com/usanspec/guide/bernoulli-venturi/"><meta property="og:image" content="https://usannote.com/usanspec/assets/og-mech4.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="기계 4대 역학 3D 학습 화면">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "FAQPage",
+   "@id": "https://usannote.com/usanspec/guide/bernoulli-venturi/#faq",
+   "url": "https://usannote.com/usanspec/guide/bernoulli-venturi/",
+   "inLanguage": "ko",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "베르누이 방정식의 가정은 무엇인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "정상 흐름, 비압축성, 비점성, 같은 유선의 네 가지입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "관 지름이 절반이 되면 유속은 몇 배가 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "단면적이 1/4이 되므로 유속은 4배가 됩니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "유속이 9.8 m/s인 물의 속도수두는 얼마인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "9.8² ÷ (2 × 9.8) = 4.9 m입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "에너지선과 수력구배선의 간격은 무엇을 뜻하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "속도수두입니다. 유속이 빠를수록 간격이 벌어집니다."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://usannote.com/usanspec/guide/bernoulli-venturi/#article",
+   "headline": "베르누이 방정식: 조건과 벤투리관 계산 예제",
+   "description": "베르누이 방정식은 압력수두, 속도수두, 위치수두의 합이 일정하다는 식입니다. 네 가지 조건과 벤투리관 압력차 30kPa 예제를 풀이합니다.",
+   "image": "https://usannote.com/usanspec/assets/og-mech4.jpg",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "ko",
+   "mainEntityOfPage": "https://usannote.com/usanspec/guide/bernoulli-venturi/",
+   "keywords": [
+    "베르누이 방정식",
+    "벤투리관 압력차 계산",
+    "속도수두 공식"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "우산스펙",
+    "url": "https://usannote.com/usanspec/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "우산스펙",
+    "url": "https://usannote.com/usanspec/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "우산스펙",
+     "item": "https://usannote.com/usanspec/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "자격증 요약",
+     "item": "https://usannote.com/usanspec/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "베르누이 방정식: 조건과 벤투리관 계산 예제",
+     "item": "https://usannote.com/usanspec/guide/bernoulli-venturi/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F8F4E9;color:#14233B;font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+.us-top{background:#0B172B}
+.us-top nav{max-width:760px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:15px;color:#B9C6D8}
+.us-top a{color:#F6EFDD;text-decoration:none;padding:10px 0}
+.us-top .us-logo{color:#F4C95D;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+.us-faq h1{font-size:clamp(26px,6.4vw,36px);line-height:1.35;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
+.us-faq h2,.us-rel h2{font-size:21px;line-height:1.45;margin:44px 0 12px}
+.us-faq p,.us-faq ul,.us-faq ol{margin:0 0 14px}
+.us-faq ul,.us-faq ol,.us-rel ul{padding-left:1.3em}
+.us-faq li,.us-rel li{margin:5px 0}
+.us-faq a,.us-rel a{color:#1D4E89;text-underline-offset:3px}
+.us-ans{font-size:19px;line-height:1.75}
+.us-ans strong{background:linear-gradient(transparent 62%,#F9DE93 62%)}
+.us-faq .us-cta{display:grid;grid-template-columns:240px 1fr;margin:24px 0 14px;background:#0B172B;color:#F6EFDD;text-decoration:none;border-radius:10px;overflow:hidden}
+.us-cta img{width:100%;height:100%;object-fit:contain;display:block;background:#14294A}
+.us-ct{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;line-height:1.55}
+.us-ct b{color:#F4C95D;font-size:19px}
+.us-ct span{font-size:16px}
+.us-ct i{font-style:normal;font-size:14px;color:#B9C6D8}
+.us-nb{white-space:nowrap}
+.us-more{font-size:16px}
+.us-tw{overflow-x:auto;margin:0 0 12px}
+.us-faq table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums}
+.us-faq th,.us-faq td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9D0B8}
+.us-faq thead th{background:#14294A;color:#F6EFDD;border:0;font-weight:600}
+.us-faq tbody th{font-weight:600}
+.us-note{font-size:15px;color:#4A586E}
+.us-faq .us-f{background:#EFE7D1;padding:12px 16px;border-radius:6px;font-weight:600}
+.us-trap{background:#FBE3DA;border-radius:10px;padding:18px 20px 6px;margin:40px 0 0}
+.us-faq .us-trap h2{margin:0 0 6px;font-size:18px;color:#8E2F14}
+.us-qa h3{font-size:17px;line-height:1.55;margin:22px 0 4px}
+.us-qa p{margin:0 0 16px;padding-bottom:18px;border-bottom:1px solid #D9D0B8}
+.us-faq .us-go a{display:block;background:#F4C95D;color:#0B172B;text-align:center;font-weight:700;text-decoration:none;padding:15px 18px;border-radius:8px;margin-top:28px}
+.us-src{margin-top:34px;font-size:14px;line-height:1.7;color:#4A586E}
+.us-src p{margin:0 0 6px}
+a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2px}
+@media(max-width:600px){.us-faq .us-cta{grid-template-columns:1fr}.us-cta img{height:auto;aspect-ratio:1200/630}.us-faq th,.us-faq td{padding:9px 9px}.us-faq table{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="us-top"><nav aria-label="현재 위치"><a class="us-logo" href="https://usannote.com/usanspec/">우산스펙</a><a href="../">자격증 요약</a><span>기계 4대 역학</span></nav></header>
+<main>
+<!-- us-faq section start -->
+<section class="us-faq" id="bernoulli-venturi" aria-labelledby="t-bernoulli-venturi">
+<h1 id="t-bernoulli-venturi">베르누이 방정식: 조건과 벤투리관 계산 예제</h1>
+<p class="us-ans">같은 유선에서 <strong>압력수두 + 속도수두 + 위치수두 = 일정</strong>합니다. 높이가 같다면 <strong>빨라지는 곳에서 압력이 낮아집니다</strong>. 정상, 비압축성, 비점성 흐름일 때만 씁니다.</p>
+<a class="us-cta" href="https://usannote.com/usanspec/cert/mech4/?scene=2"><img src="https://usannote.com/usanspec/assets/og-mech4.jpg" width="1200" height="630" alt="기계 4대 역학 3D 학습 화면" decoding="async"><span class="us-ct"><b>관을 좁혀 압력이 떨어지는 모습 보기</b><span>목 지름과 유량을 바꾸면 물기둥 높이가 바로 변합니다.</span><i>설치 없이 브라우저에서 열기</i></span></a>
+<h2>한눈에 보는 표</h2>
+<div class="us-tw" tabindex="0" role="region" aria-label="항 표"><table><thead><tr><th scope="col">항</th><th scope="col">식</th><th scope="col">단위</th></tr></thead><tbody><tr><th scope="row">압력수두</th><td>p ÷ ρg</td><td>m</td></tr><tr><th scope="row">속도수두</th><td>v² ÷ 2g</td><td>m</td></tr><tr><th scope="row">위치수두</th><td>z</td><td>m</td></tr></tbody></table></div>
+<h2>벤투리관 예제</h2>
+<p>지름 100 mm 관에 물이 2 m/s로 흐르다가 지름 50 mm로 줄어듭니다. 높이는 같습니다.</p>
+<ol><li>유속: 넓이가 1/4이므로 2 × 4 = <strong>8 m/s</strong></li><li>압력차: 1,000 × (8² − 2²) ÷ 2 = <strong>30,000 Pa = 30 kPa</strong></li></ol>
+<p>지름이 절반이면 유속은 2배가 아니라 <strong>4배</strong>입니다.</p>
+<h2>네 가지 조건</h2>
+<ul><li>정상 흐름: 시간이 지나도 상태가 그대로</li><li>비압축성 흐름: 밀도가 일정</li><li>비점성 흐름: 마찰손실이 없음</li><li>같은 유선 위의 두 점</li></ul>
+<p>마찰이 있으면 손실수두를 더한 식을 씁니다.</p>
+<div class="us-trap"><h2>시험 함정</h2><p>압력차에서 앞의 유속을 빼먹으면 32 kPa이 나옵니다. <strong>(v₂² − v₁²)</strong> 를 끝까지 계산하세요.</p></div>
+<h2>자주 묻는 질문</h2><div class="us-qa"><h3>베르누이 방정식의 가정은 무엇인가요?</h3><p>정상 흐름, 비압축성, 비점성, 같은 유선의 네 가지입니다.</p><h3>관 지름이 절반이 되면 유속은 몇 배가 되나요?</h3><p>단면적이 1/4이 되므로 유속은 4배가 됩니다.</p><h3>유속이 9.8 m/s인 물의 속도수두는 얼마인가요?</h3><p>9.8² ÷ (2 × 9.8) = 4.9 m입니다.</p><h3>에너지선과 수력구배선의 간격은 무엇을 뜻하나요?</h3><p>속도수두입니다. 유속이 빠를수록 간격이 벌어집니다.</p></div>
+<p class="us-go"><a href="https://usannote.com/usanspec/cert/mech4/?scene=2">관을 좁혀 압력이 떨어지는 모습 보기</a></p>
+<footer class="us-src"><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>내용 확인일 <time datetime="2026-12-31">2026년 12월 31일</time>. 법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer>
+</section>
+<!-- us-faq section end -->
+<nav class="us-rel" aria-labelledby="r-bernoulli-venturi"><h2 id="r-bernoulli-venturi">기계 4대 역학 요약 더 보기</h2><ul><li><a href="../carnot-efficiency-kelvin/">카르노 효율 공식과 계산: 절대온도 K가 핵심</a></li><li><a href="../beam-deflection-formulas/">보 처짐 공식 4가지: 단순보·외팔보 비교</a></li><li><a href="../natural-frequency-resonance/">고유진동수 공식과 공진: 감쇠비까지 정리</a></li><li><a href="../reynolds-number-laminar-turbulent/">레이놀즈수 공식과 층류·난류 기준</a></li></ul></nav>
+</main>
+</body>
+</html>

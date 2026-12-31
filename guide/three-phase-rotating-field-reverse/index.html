@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>3상 회전자계 원리와 역회전: 왜 2선만 바꿀까 | 우산스펙</title>
+<meta name="description" content="평형 3상 전류의 합성 자계는 한 상 최대값의 1.5배로 일정하게 회전합니다. 3선 중 2선을 바꾸면 역회전하는 이유를 정리했습니다.">
+<link rel="canonical" href="https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/">
+<link rel="icon" type="image/svg+xml" href="https://usannote.com/usanspec/assets/icon.svg">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B172B">
+<meta property="og:type" content="article"><meta property="og:site_name" content="우산스펙"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="3상 회전자계 원리와 역회전: 왜 2선만 바꿀까"><meta property="og:description" content="평형 3상 전류의 합성 자계는 한 상 최대값의 1.5배로 일정하게 회전합니다. 3선 중 2선을 바꾸면 역회전하는 이유를 정리했습니다.">
+<meta property="og:url" content="https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/"><meta property="og:image" content="https://usannote.com/usanspec/assets/og-electric.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="전기공학 3D 학습 화면">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "FAQPage",
+   "@id": "https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/#faq",
+   "url": "https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/",
+   "inLanguage": "ko",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "3상 유도전동기를 거꾸로 돌리려면 어떻게 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "전원 3선 가운데 2선의 접속을 서로 바꿉니다. 작업 전에는 반드시 전원을 차단해야 합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "3상 회전자계의 크기는 한 상의 몇 배인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "한 상이 만드는 자계 최대값의 1.5배로 일정합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "3선을 모두 바꾸면 전동기가 역회전하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "모두 한 칸씩 옮기면 상순이 그대로라 회전 방향도 바뀌지 않습니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "3상 전동기에서 한 선이 끊기면 어떻게 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "멈춘 상태에서는 교번자계만 생겨 기동하지 못하고 과열될 수 있습니다."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/#article",
+   "headline": "3상 회전자계 원리와 역회전: 왜 2선만 바꿀까",
+   "description": "평형 3상 전류의 합성 자계는 한 상 최대값의 1.5배로 일정하게 회전합니다. 3선 중 2선을 바꾸면 역회전하는 이유를 정리했습니다.",
+   "image": "https://usannote.com/usanspec/assets/og-electric.jpg",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "ko",
+   "mainEntityOfPage": "https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/",
+   "keywords": [
+    "3상 유도전동기 회전자계",
+    "3상 모터 역회전",
+    "회전자계 1.5배"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "우산스펙",
+    "url": "https://usannote.com/usanspec/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "우산스펙",
+    "url": "https://usannote.com/usanspec/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "우산스펙",
+     "item": "https://usannote.com/usanspec/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "자격증 요약",
+     "item": "https://usannote.com/usanspec/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "3상 회전자계 원리와 역회전: 왜 2선만 바꿀까",
+     "item": "https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F8F4E9;color:#14233B;font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+.us-top{background:#0B172B}
+.us-top nav{max-width:760px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:15px;color:#B9C6D8}
+.us-top a{color:#F6EFDD;text-decoration:none;padding:10px 0}
+.us-top .us-logo{color:#F4C95D;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+.us-faq h1{font-size:clamp(26px,6.4vw,36px);line-height:1.35;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
+.us-faq h2,.us-rel h2{font-size:21px;line-height:1.45;margin:44px 0 12px}
+.us-faq p,.us-faq ul,.us-faq ol{margin:0 0 14px}
+.us-faq ul,.us-faq ol,.us-rel ul{padding-left:1.3em}
+.us-faq li,.us-rel li{margin:5px 0}
+.us-faq a,.us-rel a{color:#1D4E89;text-underline-offset:3px}
+.us-ans{font-size:19px;line-height:1.75}
+.us-ans strong{background:linear-gradient(transparent 62%,#F9DE93 62%)}
+.us-faq .us-cta{display:grid;grid-template-columns:240px 1fr;margin:24px 0 14px;background:#0B172B;color:#F6EFDD;text-decoration:none;border-radius:10px;overflow:hidden}
+.us-cta img{width:100%;height:100%;object-fit:contain;display:block;background:#14294A}
+.us-ct{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;line-height:1.55}
+.us-ct b{color:#F4C95D;font-size:19px}
+.us-ct span{font-size:16px}
+.us-ct i{font-style:normal;font-size:14px;color:#B9C6D8}
+.us-nb{white-space:nowrap}
+.us-more{font-size:16px}
+.us-tw{overflow-x:auto;margin:0 0 12px}
+.us-faq table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums}
+.us-faq th,.us-faq td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9D0B8}
+.us-faq thead th{background:#14294A;color:#F6EFDD;border:0;font-weight:600}
+.us-faq tbody th{font-weight:600}
+.us-note{font-size:15px;color:#4A586E}
+.us-faq .us-f{background:#EFE7D1;padding:12px 16px;border-radius:6px;font-weight:600}
+.us-trap{background:#FBE3DA;border-radius:10px;padding:18px 20px 6px;margin:40px 0 0}
+.us-faq .us-trap h2{margin:0 0 6px;font-size:18px;color:#8E2F14}
+.us-qa h3{font-size:17px;line-height:1.55;margin:22px 0 4px}
+.us-qa p{margin:0 0 16px;padding-bottom:18px;border-bottom:1px solid #D9D0B8}
+.us-faq .us-go a{display:block;background:#F4C95D;color:#0B172B;text-align:center;font-weight:700;text-decoration:none;padding:15px 18px;border-radius:8px;margin-top:28px}
+.us-src{margin-top:34px;font-size:14px;line-height:1.7;color:#4A586E}
+.us-src p{margin:0 0 6px}
+a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2px}
+@media(max-width:600px){.us-faq .us-cta{grid-template-columns:1fr}.us-cta img{height:auto;aspect-ratio:1200/630}.us-faq th,.us-faq td{padding:9px 9px}.us-faq table{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="us-top"><nav aria-label="현재 위치"><a class="us-logo" href="https://usannote.com/usanspec/">우산스펙</a><a href="../">자격증 요약</a><span>전기공학</span></nav></header>
+<main>
+<!-- us-faq section start -->
+<section class="us-faq" id="three-phase-rotating-field-reverse" aria-labelledby="t-three-phase-rotating-field-reverse">
+<h1 id="t-three-phase-rotating-field-reverse">3상 회전자계 원리와 역회전: 왜 2선만 바꿀까</h1>
+<p class="us-ans">120°씩 떨어진 세 권선에 평형 3상 전류를 넣으면 크기가 일정한 <strong>회전자계</strong>가 생깁니다. 크기는 한 상 최대값의 <strong>1.5배</strong>입니다. <strong>3선 중 2선을 바꾸면</strong> 상순이 뒤집혀 거꾸로 돕니다.</p>
+<a class="us-cta" href="https://usannote.com/usanspec/cert/electric/?scene=2"><img src="https://usannote.com/usanspec/assets/og-electric.jpg" width="1200" height="630" alt="전기공학 3D 학습 화면" decoding="async"><span class="us-ct"><b>2선을 바꿔 역회전시켜 보기</b><span>접속을 바꾸거나 한 선을 끊어 자계의 변화를 확인하세요.</span><i>설치 없이 브라우저에서 열기</i></span></a>
+<h2>한눈에 보는 표</h2>
+<div class="us-tw" tabindex="0" role="region" aria-label="접속 상태 표"><table><thead><tr><th scope="col">접속 상태</th><th scope="col">상순</th><th scope="col">회전 방향</th></tr></thead><tbody><tr><th scope="row">원래 접속</th><td>U-V-W</td><td>정회전</td></tr><tr><th scope="row">2선을 서로 바꿈</th><td>U-W-V</td><td><strong>역회전</strong></td></tr><tr><th scope="row">3선을 모두 한 칸씩 옮김</th><td>V-W-U</td><td>정회전 그대로</td></tr><tr><th scope="row">운전 전 1선 끊김</th><td>–</td><td>기동하지 못함(교번자계)</td></tr></tbody></table></div>
+<h2>3선을 모두 옮기면 왜 그대로일까</h2>
+<p>U-V-W와 V-W-U는 시작점만 다르고 <strong>도는 순서가 같습니다</strong>. 순서를 뒤집으려면 두 선만 맞바꿔야 합니다.</p>
+<h2>한 선이 끊기면</h2>
+<p>멈춰 있는 전동기에서 한 선이 끊기면 자계가 회전하지 않고 제자리에서 커졌다 작아지는 <strong>교번자계</strong>가 됩니다. 기동 토크가 없어 돌지 못하고 큰 전류로 과열됩니다. 실제 배선을 바꾸는 작업은 전원을 차단하고 자격 있는 사람이 해야 합니다.</p>
+<div class="us-trap"><h2>시험 함정</h2><p>합성 자계의 크기는 3배가 아니라 <strong>1.5배</strong>입니다. 세 상이 동시에 최대가 되지 않기 때문입니다.</p></div>
+<h2>자주 묻는 질문</h2><div class="us-qa"><h3>3상 유도전동기를 거꾸로 돌리려면 어떻게 하나요?</h3><p>전원 3선 가운데 2선의 접속을 서로 바꿉니다. 작업 전에는 반드시 전원을 차단해야 합니다.</p><h3>3상 회전자계의 크기는 한 상의 몇 배인가요?</h3><p>한 상이 만드는 자계 최대값의 1.5배로 일정합니다.</p><h3>3선을 모두 바꾸면 전동기가 역회전하나요?</h3><p>모두 한 칸씩 옮기면 상순이 그대로라 회전 방향도 바뀌지 않습니다.</p><h3>3상 전동기에서 한 선이 끊기면 어떻게 되나요?</h3><p>멈춘 상태에서는 교번자계만 생겨 기동하지 못하고 과열될 수 있습니다.</p></div>
+<p class="us-go"><a href="https://usannote.com/usanspec/cert/electric/?scene=2">2선을 바꿔 역회전시켜 보기</a></p>
+<footer class="us-src"><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>내용 확인일 <time datetime="2026-12-31">2026년 12월 31일</time>. 법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer>
+</section>
+<!-- us-faq section end -->
+<nav class="us-rel" aria-labelledby="r-three-phase-rotating-field-reverse"><h2 id="r-three-phase-rotating-field-reverse">전기공학 요약 더 보기</h2><ul><li><a href="../electrical-engineer-exam-2027/">2027 전기기사 필기: 5과목·합격 기준·바뀐 점</a></li><li><a href="../rlc-resonance-frequency/">RLC 공진주파수 공식과 직렬·병렬 공진 차이</a></li><li><a href="../induction-motor-slip/">유도전동기 슬립·동기속도 공식과 계산 예제</a></li><li><a href="../transformer-turns-ratio/">변압기 권수비 공식: 전압·전류·저항 환산</a></li></ul></nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>카르노 효율 공식과 계산: 절대온도 K가 핵심 | 우산스펙</title>
+<meta name="description" content="카르노 효율은 1 − 저온 ÷ 고온이며 온도는 K로 넣습니다. 600K와 300K에서 50%, 열량 문제 풀이, 오토 사이클과의 차이를 정리했습니다.">
+<link rel="canonical" href="https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/">
+<link rel="icon" type="image/svg+xml" href="https://usannote.com/usanspec/assets/icon.svg">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0B172B">
+<meta property="og:type" content="article"><meta property="og:site_name" content="우산스펙"><meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="카르노 효율 공식과 계산: 절대온도 K가 핵심"><meta property="og:description" content="카르노 효율은 1 − 저온 ÷ 고온이며 온도는 K로 넣습니다. 600K와 300K에서 50%, 열량 문제 풀이, 오토 사이클과의 차이를 정리했습니다.">
+<meta property="og:url" content="https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/"><meta property="og:image" content="https://usannote.com/usanspec/assets/og-mech4.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="기계 4대 역학 3D 학습 화면">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "FAQPage",
+   "@id": "https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/#faq",
+   "url": "https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/",
+   "inLanguage": "ko",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "카르노 효율에 섭씨온도를 넣어도 되나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "안 됩니다. 섭씨온도에 273을 더해 절대온도로 바꾼 뒤 넣어야 합니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "600 K와 300 K 사이 카르노 기관의 효율은 얼마인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "1 − 300 ÷ 600 = 50 %입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "카르노 사이클은 어떤 과정으로 이루어지나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "등온 과정 2개와 단열 과정 2개로 이루어진 가역 사이클입니다."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "압축비가 8인 오토 사이클의 이론 효율은 얼마인가요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "비열비가 1.4이면 약 56.5 %입니다."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/#article",
+   "headline": "카르노 효율 공식과 계산: 절대온도 K가 핵심",
+   "description": "카르노 효율은 1 − 저온 ÷ 고온이며 온도는 K로 넣습니다. 600K와 300K에서 50%, 열량 문제 풀이, 오토 사이클과의 차이를 정리했습니다.",
+   "image": "https://usannote.com/usanspec/assets/og-mech4.jpg",
+   "datePublished": "2026-12-31",
+   "dateModified": "2026-12-31",
+   "inLanguage": "ko",
+   "mainEntityOfPage": "https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/",
+   "keywords": [
+    "카르노 효율 공식",
+    "카르노 사이클 효율 계산",
+    "오토 사이클 효율"
+   ],
+   "author": {
+    "@type": "Organization",
+    "name": "우산스펙",
+    "url": "https://usannote.com/usanspec/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "우산스펙",
+    "url": "https://usannote.com/usanspec/"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "우산스펙",
+     "item": "https://usannote.com/usanspec/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "자격증 요약",
+     "item": "https://usannote.com/usanspec/guide/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "카르노 효율 공식과 계산: 절대온도 K가 핵심",
+     "item": "https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F8F4E9;color:#14233B;font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
+.us-top{background:#0B172B}
+.us-top nav{max-width:760px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:15px;color:#B9C6D8}
+.us-top a{color:#F6EFDD;text-decoration:none;padding:10px 0}
+.us-top .us-logo{color:#F4C95D;font-weight:700}
+main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+.us-faq h1{font-size:clamp(26px,6.4vw,36px);line-height:1.35;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
+.us-faq h2,.us-rel h2{font-size:21px;line-height:1.45;margin:44px 0 12px}
+.us-faq p,.us-faq ul,.us-faq ol{margin:0 0 14px}
+.us-faq ul,.us-faq ol,.us-rel ul{padding-left:1.3em}
+.us-faq li,.us-rel li{margin:5px 0}
+.us-faq a,.us-rel a{color:#1D4E89;text-underline-offset:3px}
+.us-ans{font-size:19px;line-height:1.75}
+.us-ans strong{background:linear-gradient(transparent 62%,#F9DE93 62%)}
+.us-faq .us-cta{display:grid;grid-template-columns:240px 1fr;margin:24px 0 14px;background:#0B172B;color:#F6EFDD;text-decoration:none;border-radius:10px;overflow:hidden}
+.us-cta img{width:100%;height:100%;object-fit:contain;display:block;background:#14294A}
+.us-ct{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;line-height:1.55}
+.us-ct b{color:#F4C95D;font-size:19px}
+.us-ct span{font-size:16px}
+.us-ct i{font-style:normal;font-size:14px;color:#B9C6D8}
+.us-nb{white-space:nowrap}
+.us-more{font-size:16px}
+.us-tw{overflow-x:auto;margin:0 0 12px}
+.us-faq table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums}
+.us-faq th,.us-faq td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9D0B8}
+.us-faq thead th{background:#14294A;color:#F6EFDD;border:0;font-weight:600}
+.us-faq tbody th{font-weight:600}
+.us-note{font-size:15px;color:#4A586E}
+.us-faq .us-f{background:#EFE7D1;padding:12px 16px;border-radius:6px;font-weight:600}
+.us-trap{background:#FBE3DA;border-radius:10px;padding:18px 20px 6px;margin:40px 0 0}
+.us-faq .us-trap h2{margin:0 0 6px;font-size:18px;color:#8E2F14}
+.us-qa h3{font-size:17px;line-height:1.55;margin:22px 0 4px}
+.us-qa p{margin:0 0 16px;padding-bottom:18px;border-bottom:1px solid #D9D0B8}
+.us-faq .us-go a{display:block;background:#F4C95D;color:#0B172B;text-align:center;font-weight:700;text-decoration:none;padding:15px 18px;border-radius:8px;margin-top:28px}
+.us-src{margin-top:34px;font-size:14px;line-height:1.7;color:#4A586E}
+.us-src p{margin:0 0 6px}
+a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2px}
+@media(max-width:600px){.us-faq .us-cta{grid-template-columns:1fr}.us-cta img{height:auto;aspect-ratio:1200/630}.us-faq th,.us-faq td{padding:9px 9px}.us-faq table{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="us-top"><nav aria-label="현재 위치"><a class="us-logo" href="https://usannote.com/usanspec/">우산스펙</a><a href="../">자격증 요약</a><span>기계 4대 역학</span></nav></header>
+<main>
+<!-- us-faq section start -->
+<section class="us-faq" id="carnot-efficiency-kelvin" aria-labelledby="t-carnot-efficiency-kelvin">
+<h1 id="t-carnot-efficiency-kelvin">카르노 효율 공식과 계산: 절대온도 K가 핵심</h1>
+<p class="us-ans">카르노 효율은 <strong>η = 1 − T_L ÷ T_H</strong> 입니다. 온도는 반드시 <strong>절대온도(K)</strong> 로 넣습니다. 600 K와 300 K 사이라면 1 − 300 ÷ 600 = <strong>50 %</strong> 입니다.</p>
+<a class="us-cta" href="https://usannote.com/usanspec/cert/mech4/?scene=1"><img src="https://usannote.com/usanspec/assets/og-mech4.jpg" width="1200" height="630" alt="기계 4대 역학 3D 학습 화면" decoding="async"><span class="us-ct"><b>열원 온도를 바꿔 효율 보기</b><span>피스톤과 P-V 선도가 함께 움직여 일의 크기를 눈으로 확인할 수 있습니다.</span><i>설치 없이 브라우저에서 열기</i></span></a>
+<h2>한눈에 보는 표</h2>
+<div class="us-tw" tabindex="0" role="region" aria-label="사이클 표"><table><thead><tr><th scope="col">사이클</th><th scope="col">과정</th><th scope="col">효율을 정하는 것</th></tr></thead><tbody><tr><th scope="row">카르노</th><td>등온 2 + 단열 2</td><td>두 열원의 절대온도</td></tr><tr><th scope="row">오토</th><td>정적 2 + 단열 2</td><td>압축비와 비열비</td></tr><tr><th scope="row">브레이턴</th><td>정압 2 + 단열 2</td><td>압력비와 비열비</td></tr></tbody></table></div>
+<h2>버리는 열을 묻는 문제</h2>
+<p>500 K와 300 K 사이의 카르노 기관이 1,000 kJ을 받았습니다. 버리는 열은 얼마일까요?</p>
+<p class="us-f">Q_L = Q_H × T_L ÷ T_H = 1,000 × 300 ÷ 500 = 600 kJ</p>
+<p>남은 400 kJ이 한 일이고 효율은 40 %입니다.</p>
+<h2>오토 사이클과 비교</h2>
+<p class="us-f">η = 1 − (1 ÷ ε)^(k − 1)</p>
+<p>압축비 8, 비열비 1.4이면 1 − 8^(−0.4) = <strong>56.5 %</strong> 입니다. 공급 열량을 늘리면 일은 커지지만 효율은 그대로입니다.</p>
+<div class="us-trap"><h2>시험 함정</h2><p>327 ℃와 27 ℃를 그대로 넣으면 약 92 %가 나옵니다. 273을 더해 600 K와 300 K로 바꿔야 50 %가 나옵니다.</p></div>
+<h2>자주 묻는 질문</h2><div class="us-qa"><h3>카르노 효율에 섭씨온도를 넣어도 되나요?</h3><p>안 됩니다. 섭씨온도에 273을 더해 절대온도로 바꾼 뒤 넣어야 합니다.</p><h3>600 K와 300 K 사이 카르노 기관의 효율은 얼마인가요?</h3><p>1 − 300 ÷ 600 = 50 %입니다.</p><h3>카르노 사이클은 어떤 과정으로 이루어지나요?</h3><p>등온 과정 2개와 단열 과정 2개로 이루어진 가역 사이클입니다.</p><h3>압축비가 8인 오토 사이클의 이론 효율은 얼마인가요?</h3><p>비열비가 1.4이면 약 56.5 %입니다.</p></div>
+<p class="us-go"><a href="https://usannote.com/usanspec/cert/mech4/?scene=1">열원 온도를 바꿔 효율 보기</a></p>
+<footer class="us-src"><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>내용 확인일 <time datetime="2026-12-31">2026년 12월 31일</time>. 법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer>
+</section>
+<!-- us-faq section end -->
+<nav class="us-rel" aria-labelledby="r-carnot-efficiency-kelvin"><h2 id="r-carnot-efficiency-kelvin">기계 4대 역학 요약 더 보기</h2><ul><li><a href="../bernoulli-venturi/">베르누이 방정식: 조건과 벤투리관 계산 예제</a></li><li><a href="../beam-deflection-formulas/">보 처짐 공식 4가지: 단순보·외팔보 비교</a></li><li><a href="../natural-frequency-resonance/">고유진동수 공식과 공진: 감쇠비까지 정리</a></li><li><a href="../reynolds-number-laminar-turbulent/">레이놀즈수 공식과 층류·난류 기준</a></li></ul></nav>
+</main>
+</body>
+</html>
