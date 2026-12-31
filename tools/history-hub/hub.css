@@ -1,0 +1,16 @@
+/* 다크 아틀라스 지도 이름: 딥 네이비 · 차콜 · 골드 */
+#labels .land{font-size:25px;color:#F0DDB0;text-shadow:0 0 6px rgba(6,10,16,.95),0 0 2px #060A10,0 1px 3px #060A10}
+#labels .coral{color:#F2D2B8}#labels .mint{color:#DDE2C0}#labels .blue{color:#CBD8E8}#labels .gold{color:#F4DFA4}#labels .ivory{color:#EFE6D2}#labels .soft{color:#C4C2B6;font-size:17px}
+#labels .isl{font:600 12px/1.25 var(--sans,"Pretendard","USN Sans",sans-serif);letter-spacing:0}
+#labels .sea{color:#7E9DB9;text-shadow:0 1px 3px rgba(6,10,16,.8)}
+#labels .city,#labels .riv{font-family:"Usan UI","USN Sans","Pretendard","Apple SD Gothic Neo","Hiragino Sans","PingFang SC","PingFang TC","Noto Sans CJK KR",sans-serif;text-shadow:0 0 3px #070B12,0 0 3px #070B12,0 1px 2px #070B12,0 0 7px rgba(7,11,18,.9);padding:0;background:none}
+#labels .city{font-size:13px;font-weight:600;line-height:1.25;color:#F1ECE0}
+#labels .city.cap{font-size:15px;font-weight:700;color:#F7D67E}
+#labels .city s{text-decoration:none;font-size:11.5px;font-weight:500;margin-left:4px;color:#D3CCBB}
+#labels .riv{font-size:12.5px;font-weight:500;letter-spacing:.06em;color:#A6CBEA}
+#labels .dot{width:7px;height:7px;padding:0;border-radius:50%;background:#EDE3CC;box-shadow:0 0 0 1.5px #0A1018,0 0 0 2.5px rgba(237,227,204,.45)}
+#labels .dot.cap{width:9px;height:9px;background:#F4C95D;box-shadow:0 0 0 2px #0A1018,0 0 0 3.2px #F4C95D}
+#labels .pin{background:rgba(9,15,25,.86);box-shadow:inset 0 0 0 1px rgba(228,196,120,.34);color:#F4EFE3}
+#labels .lead{width:1px;height:1.5px;padding:0;border-radius:0;background:#E4C478;transform-origin:0 50%;opacity:.8}
+#labels .pin{z-index:3}#labels .city,#labels .dot,#labels .riv,#labels .land{z-index:2}#labels .lead{z-index:1}
+#labels:lang(en) .land{font-size:20px;letter-spacing:.04em}#labels:lang(en) .soft{font-size:15px}#labels:lang(en) .sea{letter-spacing:.12em}#labels:lang(en) .riv{font-size:12px;letter-spacing:0}#labels:lang(en) .city.cap{font-size:14px}
