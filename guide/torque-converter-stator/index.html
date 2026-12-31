@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://usannote.com/usanspec/guide/torque-converter-stator/">
 <link rel="icon" type="image/svg+xml" href="https://usannote.com/usanspec/assets/icon.svg">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0B172B">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="article"><meta property="og:site_name" content="우산스펙"><meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="토크컨버터 원리: 펌프·터빈·스테이터 역할"><meta property="og:description" content="토크컨버터는 오일로 동력을 전달하고 스테이터가 오일 방향을 바꿔 토크를 키웁니다. 클러치 점, 록업 클러치, 유체클러치와의 차이를 정리했습니다.">
 <meta property="og:url" content="https://usannote.com/usanspec/guide/torque-converter-stator/"><meta property="og:image" content="https://usannote.com/usanspec/assets/og-automaster.jpg">
@@ -110,56 +110,16 @@
  ]
 }
 </script>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#F8F4E9;color:#14233B;font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
-.us-top{background:#0B172B}
-.us-top nav{max-width:760px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:15px;color:#B9C6D8}
-.us-top a{color:#F6EFDD;text-decoration:none;padding:10px 0}
-.us-top .us-logo{color:#F4C95D;font-weight:700}
-main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
-.us-faq h1{font-size:clamp(26px,6.4vw,36px);line-height:1.35;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
-.us-faq h2,.us-rel h2{font-size:21px;line-height:1.45;margin:44px 0 12px}
-.us-faq p,.us-faq ul,.us-faq ol{margin:0 0 14px}
-.us-faq ul,.us-faq ol,.us-rel ul{padding-left:1.3em}
-.us-faq li,.us-rel li{margin:5px 0}
-.us-faq a,.us-rel a{color:#1D4E89;text-underline-offset:3px}
-.us-ans{font-size:19px;line-height:1.75}
-.us-ans strong{background:linear-gradient(transparent 62%,#F9DE93 62%)}
-.us-faq .us-cta{display:grid;grid-template-columns:240px 1fr;margin:24px 0 14px;background:#0B172B;color:#F6EFDD;text-decoration:none;border-radius:10px;overflow:hidden}
-.us-cta img{width:100%;height:100%;object-fit:contain;display:block;background:#14294A}
-.us-ct{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;line-height:1.55}
-.us-ct b{color:#F4C95D;font-size:19px}
-.us-ct span{font-size:16px}
-.us-ct i{font-style:normal;font-size:14px;color:#B9C6D8}
-.us-nb{white-space:nowrap}
-.us-more{font-size:16px}
-.us-tw{overflow-x:auto;margin:0 0 12px}
-.us-faq table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums}
-.us-faq th,.us-faq td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9D0B8}
-.us-faq thead th{background:#14294A;color:#F6EFDD;border:0;font-weight:600}
-.us-faq tbody th{font-weight:600}
-.us-note{font-size:15px;color:#4A586E}
-.us-faq .us-f{background:#EFE7D1;padding:12px 16px;border-radius:6px;font-weight:600}
-.us-trap{background:#FBE3DA;border-radius:10px;padding:18px 20px 6px;margin:40px 0 0}
-.us-faq .us-trap h2{margin:0 0 6px;font-size:18px;color:#8E2F14}
-.us-qa h3{font-size:17px;line-height:1.55;margin:22px 0 4px}
-.us-qa p{margin:0 0 16px;padding-bottom:18px;border-bottom:1px solid #D9D0B8}
-.us-faq .us-go a{display:block;background:#F4C95D;color:#0B172B;text-align:center;font-weight:700;text-decoration:none;padding:15px 18px;border-radius:8px;margin-top:28px}
-.us-src{margin-top:34px;font-size:14px;line-height:1.7;color:#4A586E}
-.us-src p{margin:0 0 6px}
-a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2px}
-@media(max-width:600px){.us-faq .us-cta{grid-template-columns:1fr}.us-cta img{height:auto;aspect-ratio:1200/630}.us-faq th,.us-faq td{padding:9px 9px}.us-faq table{font-size:15px}}
-</style>
+<!--us:css--><link rel="stylesheet" href="https://usannote.com/usanspec/assets/site.css?v=0f8ca86b"><!--/us:css-->
 </head>
-<body>
-<header class="us-top"><nav aria-label="현재 위치"><a class="us-logo" href="https://usannote.com/usanspec/">우산스펙</a><a href="../">자격증 요약</a><span>AutoMaster 자동차정비</span></nav></header>
+<body class="s-doc" data-page="guide/torque-converter-stator">
+<!--us:top--><header class="s-bar" lang="ko"><nav aria-label="우산스펙"><a class="s-logo" href="https://usannote.com/usanspec/"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 3v4"/><path d="M6 34.5A26 26 0 0 1 58 34.5q-4.3-4.6-8.7 0-4.3-4.6-8.6 0-4.4-4.6-8.7 0-4.3-4.6-8.7 0-4.3-4.6-8.6 0-4.4-4.6-8.7 0z"/><path d="M32 35v18a6 6 0 0 1-12 0v-1"/></g><g fill="#1D5FD1"><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(0 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(45 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(90 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(135 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(180 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(225 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(270 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(315 32 24)"/><path fill-rule="evenodd" d="M32 16.4a7.6 7.6 0 1 0 0 15.2 7.6 7.6 0 0 0 0-15.2zm0 4.6a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></svg>우산스펙</a><a href="https://usannote.com/usanspec/#certs">종목</a><a href="https://usannote.com/usanspec/guide/">요약 35편</a><a class="s-here" href="https://usannote.com/usanspec/guide/#automaster">자동차정비</a></nav></header><!--/us:top-->
 <main>
 <!-- us-faq section start -->
 <section class="us-faq" id="torque-converter-stator" aria-labelledby="t-torque-converter-stator">
 <h1 id="t-torque-converter-stator">토크컨버터 원리: 펌프·터빈·스테이터 역할</h1>
 <p class="us-ans">토크컨버터는 <strong>펌프</strong>가 오일을 돌리고 <strong>터빈</strong>이 그 힘을 받아 변속기로 보내는 장치입니다. <strong>스테이터</strong>는 터빈에서 나온 오일의 방향을 바꿔 <strong>토크를 키웁니다</strong>.</p>
-<a class="us-cta" href="https://usannote.com/usanspec/cert/automaster/#c2"><img src="https://usannote.com/usanspec/assets/og-automaster.jpg" width="1200" height="630" alt="AutoMaster 자동차정비 3D 학습 화면" decoding="async"><span class="us-ct"><b>토크컨버터 안의 오일 흐름 보기</b><span>스테이터가 멈춘 때와 도는 때를 3D로 비교하세요.</span><i>설치 없이 브라우저에서 열기</i></span></a>
+<a class="us-cta" href="https://usannote.com/usanspec/cert/automaster/#c2" data-cta="guide_top"><img src="https://usannote.com/usanspec/assets/og-automaster.jpg" width="1200" height="630" alt="AutoMaster 자동차정비 3D 학습 화면" decoding="async"><span class="us-ct"><b>토크컨버터 안의 오일 흐름 보기</b><span>스테이터가 멈춘 때와 도는 때를 3D로 비교하세요.</span><i>무료 실습 시작</i></span></a>
 <h2>한눈에 보는 표</h2>
 <div class="us-tw" tabindex="0" role="region" aria-label="부품 표"><table><thead><tr><th scope="col">부품</th><th scope="col">연결된 곳</th><th scope="col">하는 일</th></tr></thead><tbody><tr><th scope="row">펌프(임펠러)</th><td>엔진 크랭크축</td><td>오일을 바깥으로 밀어 보냄</td></tr><tr><th scope="row">터빈(러너)</th><td>변속기 입력축</td><td>오일의 힘을 받아 회전</td></tr><tr><th scope="row">스테이터</th><td>일방향 클러치를 거쳐 고정축</td><td>오일 방향을 바꿔 토크를 키움</td></tr><tr><th scope="row">록업 클러치</th><td>펌프와 터빈 사이</td><td>둘을 직접 이어 미끄럼을 없앰</td></tr></tbody></table></div>
 <h2>클러치 점이란</h2>
@@ -168,11 +128,12 @@ a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2p
 <p>유체클러치에는 스테이터가 없습니다. 그래서 토크를 키우지 못하고 토크비가 1을 넘지 않습니다. 차가 멈춰 있을 때(스톨) 토크비가 가장 큰 것이 토크컨버터의 장점입니다.</p>
 <div class="us-trap"><h2>시험 함정</h2><p>스테이터가 도는 구간에서는 토크가 커지지 않습니다. 토크가 커지는 것은 스테이터가 <strong>멈춰 있을 때</strong>입니다.</p></div>
 <h2>자주 묻는 질문</h2><div class="us-qa"><h3>토크컨버터에서 스테이터가 하는 일은 무엇인가요?</h3><p>터빈에서 나온 오일의 방향을 펌프 회전을 돕는 쪽으로 바꿔 토크를 키웁니다.</p><h3>클러치 점 이후 토크비는 얼마인가요?</h3><p>스테이터가 함께 돌기 때문에 토크비는 1이 됩니다.</p><h3>록업 클러치는 왜 필요한가요?</h3><p>펌프와 터빈을 기계적으로 이어 미끄럼 손실을 없애고 연비를 높이기 위해서입니다.</p><h3>토크비가 가장 큰 때는 언제인가요?</h3><p>터빈이 멈춰 있는 스톨 상태, 곧 출발하는 순간입니다.</p></div>
-<p class="us-go"><a href="https://usannote.com/usanspec/cert/automaster/#c2">토크컨버터 안의 오일 흐름 보기</a></p>
-<footer class="us-src"><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>내용 확인일 <time datetime="2026-12-31">2026년 12월 31일</time>. 법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer>
+<!--us:go--><p class="us-go"><a class="s-btn on" href="https://usannote.com/usanspec/cert/automaster/#c2" data-cta="guide_lab">무료 실습 시작</a><a class="s-btn" href="https://usannote.com/usanspec/cert/automaster/#x1" data-cta="guide_quiz">모의고사 50문제 풀기</a></p><!--/us:go-->
+<!--us:src--><footer class="us-src"><ul class="s-badge" data-check-due="2027-12-31"><li><b>최종 확인일</b><time datetime="2026-12-31">2026년 12월 31일</time></li><li class="due"><b data-due-label>다음 확인 기한</b><time datetime="2027-12-31">2027년 12월 31일</time></li></ul><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer><!--/us:src-->
 </section>
 <!-- us-faq section end -->
 <nav class="us-rel" aria-labelledby="r-torque-converter-stator"><h2 id="r-torque-converter-stator">AutoMaster 자동차정비 요약 더 보기</h2><ul><li><a href="../auto-maintenance-exam-guide-2027/">2027 자동차정비산업기사 필기: 4과목·합격 기준</a></li><li><a href="../camber-caster-toe/">캠버·캐스터·토인 차이 한눈에 보기</a></li><li><a href="../vapor-lock-vs-fade/">베이퍼 록과 페이드 현상 차이, 원인과 대책</a></li><li><a href="../can-termination-60ohm/">CAN 통신 종단저항이 60Ω인 이유와 진단법</a></li></ul></nav>
 </main>
+<!--us:foot--><footer class="s-foot" lang="ko"><div><ul><li><a href="https://usannote.com/usanspec/cert/automaster/">자동차정비</a></li><li><a href="https://usannote.com/usanspec/cert/auto-4stroke/">4행정 엔진</a></li><li><a href="https://usannote.com/usanspec/cert/electric/">전기공학</a></li><li><a href="https://usannote.com/usanspec/cert/safety/">산업안전기사</a></li><li><a href="https://usannote.com/usanspec/cert/drone/">드론</a></li><li><a href="https://usannote.com/usanspec/cert/history/">한능검</a></li><li><a href="https://usannote.com/usanspec/cert/mech4/">4대 역학</a></li><li><a href="https://usannote.com/usanspec/guide/">요약 35편</a></li></ul><ul class="s-fam"><li><a href="https://usannote.com/">Usan Note 제공</a></li><li><a href="https://usannote.com/contact.html">문의</a></li><li><a href="https://usannote.com/privacy.html">개인정보처리방침</a></li><li><a href="https://usannote.com/terms.html">이용약관</a></li></ul></div></footer><script src="https://usannote.com/usanspec/assets/site-config.js?v=46d29589"></script><script src="https://usannote.com/usanspec/assets/site.js?v=a9fe9311"></script><!--/us:foot-->
 </body>
 </html>

@@ -1,0 +1,147 @@
+/* 3D 실습 화면(cert/*) 덧입힘: 상단·카드·버튼은 화이트·네이비·블루, 3D 화면은 네이비 칠판으로 둔다.
+   각 페이지 안의 원래 스타일 뒤에 불러온다. */
+:root{--bar:52px;--peek:46px}
+html,body.lab{height:auto;min-height:100%;overflow:visible;background:#fff}
+body.lab{overflow-x:clip;
+ --navy0:#fff;--navy1:#fff;--navy2:#EEF3FB;--navy3:#D3DFF0;--n0:#fff;--n1:#fff;--n2:#EEF3FB;--n3:#D3DFF0;
+ --ivory:#14233B;--soft:#4A5B75;--gold:#1D5FD1;--coral:#B93414;--mint:#0A7358;--blue:#1D5FD1;--line:#C9D6E8;--gline:#1D5FD1;--rule:#DCE5F1;color:var(--ivory)}
+html[lang=ko] body.lab{--serif:"Usan UI","USN Sans","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+html[lang=ko] body.lab :is(h1,h2,#capn,#brand strong,.f1 strong,.part h2,.path h3){font-weight:700;letter-spacing:-.02em}
+/* 3D 위에 얹히는 글자는 어두운 바탕용 색을 유지 */
+.lab :is(#gl,#stage,#labels,#leaders,#nogl,.svgw,.crtw){--navy0:#0B172B;--navy1:#0E1E36;--navy2:#14294A;--navy3:#1D3860;--n0:#0B172B;--n1:#0E1E36;--n2:#14294A;--n3:#1D3860;--ivory:#F4F8FF;--soft:#C2D0E4;--gold:#F4C95D;--coral:#FF8B6B;--mint:#5FE0BF;--blue:#A9C0FF;--line:rgba(185,198,216,.3);--gline:rgba(244,201,93,.3);--rule:rgba(185,198,216,.2)}
+.lab :is(#stage,#labels,.svgw,.crtw){color:var(--ivory)}
+.lab #leaders line{stroke:#A9C8FF}.lab #leaders circle{fill:#A9C8FF}
+.lab .s-bar{position:relative;z-index:4;height:var(--bar)}.lab .s-bar nav{max-width:none;height:51px;padding:0 24px}
+.lab #brand b{display:none}
+
+/* 화면 전체에 고정되던 실습 화면을 첫 화면 높이에 놓고, 아래로 내리면 허브가 나오게 한다 */
+.lab:not(.lab-auto) #gl{position:absolute;inset:0 auto auto 0;width:100vw;height:100vh;height:100dvh}
+.lab :is(#labels,#leaders):not(#stage *){position:absolute;inset:0 auto auto 0;width:100vw;height:100vh;height:100dvh}
+.lab #ui{position:absolute;inset:var(--bar) 0 auto;height:calc(100vh - var(--bar) - var(--peek));height:calc(100svh - var(--bar) - var(--peek))}
+.lab #ui::before,.lab #labels::before,.lab #labels::after{display:none}
+.lab .pane{overscroll-behavior:auto}
+.lab.lab-auto #app{height:calc(100vh - var(--bar) - var(--peek));height:calc(100svh - var(--bar) - var(--peek))}
+
+/* 공통 부품 */
+.lab :is(#tabs,#scenes,#langs) button:hover{color:var(--gold)}
+.lab #panel{background:#fff}
+.lab #scenes button{background:var(--navy2);color:var(--soft)}.lab #scenes button[aria-pressed=true]{background:var(--gold);color:#fff}
+.lab :is(.tg,.opt,.sub){border-color:#C9D6E8}.lab .tg[aria-pressed=true]{background:#E8F0FD}.lab .opt.set,.lab .opt.pick{background:#E8F0FD}
+.lab .opt.ok{background:#E2F5EF}.lab .opt.no{background:#FDECE7}
+.lab .nums .ok{background:#0A7358;color:#fff}.lab .nums .no{background:#B93414;color:#fff}
+.lab mark.y{background:linear-gradient(transparent 58%,#CFE1FF 58%)}.lab mark.c{background:linear-gradient(transparent 58%,#FBD3C8 58%)}.lab mark.m{background:linear-gradient(transparent 58%,#C5EBDF 58%)}
+.lab .covered mark.y:not(.show),.lab .cover mark:not(.show){background:var(--gold)}.lab .covered mark.m:not(.show){background:var(--mint)}
+.lab .rot .ccw i{background:#0F2747}
+.lab .note b{color:inherit}
+.lab input[type=range]::-webkit-slider-thumb{background:#fff;border:2px solid var(--gold);box-shadow:0 1px 3px rgba(15,39,71,.3)}
+.lab input[type=range]::-moz-range-thumb{background:#fff;border:2px solid var(--gold);box-sizing:border-box}
+.lab .o2wrap b{box-shadow:0 0 0 2px #fff}
+
+/* 드론 · 산업안전 · 4대 역학 · 전기 */
+@media (min-width:861px) and (min-height:561px){
+ .lab-std #ui{padding:0;gap:0}
+ .lab-std #head{background:#fff;padding:12px 24px 2px}.lab-std h1{font-size:27px;margin:0 0 6px}
+ .lab-std #langs{background:#fff;justify-self:stretch;justify-content:flex-end;height:auto;margin:0;padding:12px 16px 0;align-items:flex-start;border-left:1px solid var(--rule)}
+ .lab-std #scenes{background:#fff;padding:0 24px 12px;align-self:stretch;border-bottom:1px solid var(--rule)}
+ .lab-std #stage{margin:12px 20px}.lab-std #reset{bottom:0}
+ .lab-std #panel{border-radius:0;border-left:1px solid var(--rule)}
+}
+@media (max-width:860px) and (orientation:portrait){
+ .lab-std #ui{padding:0}.lab-std :is(#head,#langs,#scenes){background:#fff}
+ .lab-std #head{padding:8px 16px 0}.lab-std #langs{justify-self:stretch;margin:0;padding-left:7px}
+ .lab-std #stage{margin:10px 12px 14px}
+ .lab-std #scenes{margin:0;padding:4px 16px 10px;border-bottom:1px solid var(--rule)}
+}
+
+/* 4행정 엔진 */
+.lab-engine .moved :is(#head,#langs,#card,#dock),.lab-engine :is(#head,#langs,#card,#dock){background:#fff;box-shadow:none;border-radius:0}
+.lab-engine #exam{background:#EEF3FB}.lab-engine #jumps button{background:var(--navy2);color:var(--soft)}.lab-engine #jumps button[aria-pressed=true]{background:var(--gold);color:#fff}
+.lab-engine #strip{background:#0F2747}.lab-engine #cursor,.lab-engine #cursor::after{background:#fff}.lab-engine #cursor::after{box-shadow:0 0 0 2px var(--gold)}.lab-engine #sparkmark{color:#F4C95D}
+html[lang=ko] .lab-engine #card h2{font-weight:700}.lab #alpha::-webkit-slider-thumb{background:#fff;border:2px solid var(--gold)}.lab #alpha::-moz-range-thumb{background:#fff;border:2px solid var(--gold);box-sizing:border-box}
+.lab-engine #speeds button[aria-pressed=true]{background:var(--navy2)}
+@media (min-width:861px) and (min-height:561px){
+ .lab-engine #ui{padding:0;column-gap:0;grid-template:auto minmax(0,1fr) auto/388px minmax(0,1fr) auto}
+ .lab-engine #head{grid-area:1/1/2/3;padding:12px 24px 10px;border-bottom:1px solid var(--rule)}.lab-engine h1{font-size:27px;margin:0}
+ .lab-engine #langs{align-self:stretch;align-items:flex-start;height:auto;padding:12px 16px 0;border-bottom:1px solid var(--rule)}
+ .lab-engine #card{align-self:stretch;padding:18px 24px 12px;overflow:auto;border-right:1px solid var(--rule)}
+ .lab-engine #stage{grid-area:2/2/3/4;margin:12px 20px}
+ .lab-engine #dock{max-width:none;margin:0;padding:10px 24px 12px;border-top:1px solid var(--rule)}
+}
+@media (max-width:860px) and (orientation:portrait){
+ .lab-engine #ui{padding:0}.lab-engine #head{padding:8px 16px 0}.lab-engine :is(#sub,#exam small){display:none}
+ .lab-engine #langs{margin:0;padding:0 7px;border-bottom:1px solid var(--rule)}.lab-engine #stage{margin:0 16px}
+ .lab-engine #card{padding:8px 16px 0;border-top:1px solid var(--rule)}.lab-engine #dock{margin:0;padding:6px 16px 6px}
+ .lab-engine #sdesc{min-height:0}.lab-engine #exam{min-height:0}
+}
+
+/* 한능검 */
+.lab-history #labels .pin.on{background:#fff;color:#0F2747}.lab-history #labels .pin.on i{color:#1D5FD1}
+.lab-history .data{background:#EEF3FB}.lab-history .f1{background:#0F2747;color:#fff}.lab-history :is(.f1 small,.f1 u){color:#C2D0E4}
+.lab-history .evs button:hover span{color:var(--gold)}.lab-history .b2[aria-pressed=true]{background:#E8F0FD}
+.lab-history .opt{background:#fff;box-shadow:inset 0 0 0 1px #C9D6E8}
+.lab-history mark{background:linear-gradient(transparent 58%,#CFE1FF 58%)}
+@media (min-width:861px) and (min-height:561px){
+ .lab-history #ui{padding:0;gap:0}.lab-history #head{background:#fff;padding:12px 24px 10px;border-bottom:1px solid var(--rule)}.lab-history h1{font-size:27px}
+ .lab-history #stage{margin:12px 24px}.lab-history #line{background:#fff;padding:18px 20px 6px 24px;border-top:1px solid var(--rule)}
+ .lab-history #panel{border-radius:0;border-left:1px solid var(--rule)}
+}
+@media (max-width:860px) and (orientation:portrait){
+ html,body.lab-history{height:auto;background:#fff}
+ .lab-history #gl,.lab-history #labels{height:100vh;height:100dvh}
+ .lab-history #ui{padding:0;height:calc(100vh - var(--bar) - var(--peek));height:calc(100svh - var(--bar) - var(--peek))}
+ .lab-history #head{background:#fff;padding:10px 16px;text-shadow:none;border-bottom:1px solid var(--rule)}.lab-history #brand{color:var(--soft)}
+ .lab-history #stage{margin-top:10px}
+ .lab-history #line{margin-bottom:10px}.lab-history #stops button{background:#fff;color:var(--ivory)}.lab-history #stops button[aria-current=true]{background:var(--gold);color:#fff}
+ .lab-history #play{background:#fff;color:var(--ivory)}
+ .lab-history #panel{margin:0;border-radius:16px 16px 0 0}
+}
+
+/* 자동차정비 */
+.lab-auto #tabs sup{color:#fff}
+.lab-auto .btn:not(.pri):hover,.lab-auto .nd:hover{background:#C2D2EA}.lab-auto .btn.pri:hover{background:#174CA8}
+.lab-auto .btn.pri,.lab-auto .nd.on{color:#fff}
+.lab-auto .ops .good{background:#E2F5EF}.lab-auto .ops .bad{background:#FDECE7}
+.lab-auto #tools button{background:var(--navy2)}.lab-auto #tools button[aria-pressed=true]{background:var(--gold);color:#fff}
+.lab-auto .opts button[aria-pressed=true]{background:#E8F0FD}
+.lab-auto .outs{background:var(--navy2)}
+.lab-auto #stage{background:#14294A}
+
+/* 허브: 실습 화면 바로 아래 */
+.hub{position:relative;z-index:3;background:#fff;color:var(--s-text);font:400 16px/1.65 var(--s-font);word-break:keep-all;overflow-wrap:break-word;border-top:1px solid var(--s-line)}
+.lab:not(.lab-auto) .hub{margin-top:calc(100vh - var(--bar) - var(--peek));margin-top:calc(100svh - var(--bar) - var(--peek))}
+.hub *{box-sizing:border-box}
+.hub .peek{display:flex;align-items:center;justify-content:center;gap:6px 14px;width:100%;height:calc(var(--peek) - 1px);padding:0 16px;font:700 15px/1.3 var(--s-font);color:var(--s-blue);background:#fff;border:0;border-bottom:1px solid var(--s-line);white-space:nowrap;cursor:pointer}
+.hub .peek span{font-weight:400;color:var(--s-mute);font-size:14px}.hub .peek svg{width:16px;height:16px;flex:none}
+.hub .in{max-width:1080px;margin:0 auto;padding:40px 20px 48px}
+.lab .hub h2{font:700 24px/1.4 var(--s-font);letter-spacing:-.02em;color:var(--s-navy);margin:0 0 6px;outline:none}
+.hub .lead{color:var(--s-mute);margin:0 0 18px}
+.hub .go{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.hub .faq{list-style:none;margin:0;padding:0;border-top:1px solid var(--s-line)}
+.hub .faq li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 20px;align-items:center;border-bottom:1px solid var(--s-line)}
+.hub .faq a{display:flex;align-items:center;min-height:52px;padding:8px 0;color:var(--s-text);text-decoration:none;font-weight:700;line-height:1.45}
+.hub .faq a:hover{color:var(--s-blue);text-decoration:underline;text-underline-offset:4px}
+.hub .faq a.see{font-weight:400;font-size:15px;color:var(--s-blue);white-space:nowrap}
+.hub .packs{margin:40px 0 0;padding:26px 28px;border-radius:12px;background:var(--s-tint)}
+.lab .hub .packs h2{font-size:21px;margin:0 0 12px}
+.hub .packs dl{display:block;margin:0}
+.hub .packs dl>div{display:grid;grid-template-columns:132px 108px minmax(0,1fr) auto;gap:4px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--s-line)}
+.hub .packs dt{font:700 16px/1.4 var(--s-font);color:var(--s-navy)}.hub .packs dd{margin:0;font:400 15px/1.5 var(--s-font);color:var(--s-mute);white-space:normal}.hub .packs dd.won{font-weight:700;font-size:18px;color:var(--s-navy);white-space:nowrap}
+.hub .packs .s-btn{min-height:44px;padding:8px 16px;font-size:15px;min-width:152px}
+.hub .packs p{margin:10px 0 0;font-size:14px;color:var(--s-mute)}
+.hub .src{margin:36px 0 0;font-size:14.5px;color:var(--s-mute)}.hub .src p{margin:0 0 4px}.hub .src a{color:var(--s-blue);text-underline-offset:3px}
+@media (max-width:860px){.lab .s-bar nav{padding:0 16px;gap:4px 16px}.lab.lab-auto #app{height:auto}
+ .hub .in{padding:30px 16px 40px}.hub .go .s-btn{flex:1 1 100%}.hub .faq li{grid-template-columns:minmax(0,1fr)}.hub .faq a{min-height:44px;padding:10px 0 0}.hub .faq a.see{padding:0 0 4px}
+ .hub .packs{margin-inline:-16px;padding:24px 16px;border-radius:0}.hub .packs dl>div{grid-template-columns:minmax(0,1fr) auto}.hub .packs dl>div>:nth-child(n+3){grid-column:1/-1}.hub .packs .s-btn{width:100%}}
+@media (max-height:560px) and (orientation:landscape){:root{--bar:44px;--peek:0px}.lab .s-bar nav{height:43px}.lab .s-bar a,.lab .s-bar button{min-height:40px}.lab-std :is(#head,#langs,#scenes){background:#fff}}
+.lab-auto .two .svgw{background:#14294A;border-radius:8px;padding:6px}
+@media (max-height:560px) and (orientation:landscape){
+ .hub .peek{display:none}
+ .lab-history :is(#head,#line){--ivory:#F4F8FF;--soft:#C2D0E4;--gold:#F4C95D;--n0:#0B172B;--n3:#1D3860;color:var(--ivory)}
+ .lab-history #stops button{text-shadow:0 0 6px #0B172B,0 1px 2px #0B172B}
+ .lab-engine :is(#head,#card){padding:6px 10px;border-radius:0}.lab-engine #dock{padding:6px 10px;margin-top:4px}
+ .lab-std #head{padding:0 10px}.lab-std #scenes{padding:4px 0}
+}
+/* 한능검 '3D로 보는 유물' 단추: 흰 패널에서 읽히는 색 */
+.lab-history .usan-relic{color:var(--soft);border-top-color:var(--rule)!important}
+.lab-history .usan-relic button{border-color:var(--gold);color:var(--gold);background:#fff}.lab-history .usan-relic button:hover{background:#E8F0FD}
+.lab-history .usan-relic a{color:var(--soft)}

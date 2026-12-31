@@ -1,0 +1,885 @@
+{
+ "about": "확인 기한 관리표. check_due가 오늘보다 앞서면 기한 경과. python3 tools/review_due.py 로 경과 항목만 볼 수 있다. effective_from이 null이면 시행일 개념이 없는 원리·공식이거나 시작일 미확인(note 참고).",
+ "cycle_days": {
+  "law": 90,
+  "exam": 90,
+  "principle": 365
+ },
+ "count": 42,
+ "items": [
+  {
+   "id": "history",
+   "type": "cert",
+   "title": "한능검",
+   "url": "https://usannote.com/usanspec/cert/history/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": "2027-01-01",
+   "effective_until": null,
+   "check_due": "2027-01-11",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+     "url": "https://www.historyexam.go.kr/"
+    },
+    {
+     "name": "우리역사넷(국사편찬위원회)",
+     "url": "https://contents.history.go.kr/"
+    },
+    {
+     "name": "우리역사넷 교과서 용어 해설: 3부",
+     "url": "https://contents.history.go.kr/front/tg/view.do?treeId=0200&levelId=tg_004_2210&pageUnit=10"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "korean-history-exam-grade-2027",
+   "type": "guide",
+   "title": "2027 한능검 심화: 등급 점수·문항 수·시험 일정",
+   "url": "https://usannote.com/usanspec/guide/korean-history-exam-grade-2027/",
+   "category": "exam",
+   "last_checked": "2026-12-31",
+   "effective_from": "2027-01-01",
+   "effective_until": null,
+   "check_due": "2027-01-11",
+   "basis": null,
+   "sources": [
+    {
+     "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+     "url": "https://www.historyexam.go.kr/"
+    }
+   ],
+   "note": "제82회 정기접수 시작(2027-01-12) 전에 일정 재확인"
+  },
+  {
+   "id": "automaster",
+   "type": "cert",
+   "title": "자동차정비",
+   "url": "https://usannote.com/usanspec/cert/automaster/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "drone",
+   "type": "cert",
+   "title": "드론",
+   "url": "https://usannote.com/usanspec/cert/drone/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-11-13",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "한국교통안전공단 초경량비행장치 조종교육교관과정",
+     "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=02020400"
+    },
+    {
+     "name": "한국교통안전공단 조종자 증명 시험 안내",
+     "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+    },
+    {
+     "name": "항공안전법 제161조",
+     "url": "https://www.law.go.kr/법령/항공안전법/제161조"
+    },
+    {
+     "name": "항공안전법 제166조",
+     "url": "https://www.law.go.kr/법령/항공안전법/제166조"
+    },
+    {
+     "name": "항공안전법(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/항공안전법"
+    },
+    {
+     "name": "항공안전법 시행규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/항공안전법시행규칙"
+    },
+    {
+     "name": "항공안전기술원 특별비행승인 안내",
+     "url": "https://www.kiast.or.kr/kr/sub06_06_01_02.do"
+    },
+    {
+     "name": "찾기쉬운 생활법령정보 드론 조종자 증명",
+     "url": "https://www.easylaw.go.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "electric",
+   "type": "cert",
+   "title": "전기공학",
+   "url": "https://usannote.com/usanspec/cert/electric/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": "2027-01-01",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "safety",
+   "type": "cert",
+   "title": "산업안전기사",
+   "url": "https://usannote.com/usanspec/cert/safety/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": "2027-01-01",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    },
+    {
+     "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "auto-maintenance-exam-guide-2027",
+   "type": "guide",
+   "title": "2027 자동차정비산업기사 필기: 4과목·합격 기준",
+   "url": "https://usannote.com/usanspec/guide/auto-maintenance-exam-guide-2027/",
+   "category": "exam",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": "2027-12-31",
+   "check_due": "2027-03-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": "적용 시작일은 큐넷 원문에서 확인 후 기입"
+  },
+  {
+   "id": "confined-space-oxygen-18",
+   "type": "guide",
+   "title": "밀폐공간 적정공기 기준: 산소 18% 이상 23.5% 미만",
+   "url": "https://usannote.com/usanspec/guide/confined-space-oxygen-18/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-12-31",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제618조·제619조의2·제620조·제623조·제640조·제643조",
+   "sources": [
+    {
+     "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "drone-instructor-requirements",
+   "type": "guide",
+   "title": "드론 지도조종자 자격 조건: 만 18세·1종·100시간",
+   "url": "https://usannote.com/usanspec/guide/drone-instructor-requirements/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-11-13",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "항공안전법 2026년 11월 13일 시행본, 한국교통안전공단 교육 안내",
+   "sources": [
+    {
+     "name": "한국교통안전공단 초경량비행장치 조종교육교관과정",
+     "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=02020400"
+    },
+    {
+     "name": "한국교통안전공단 조종자 증명 시험 안내",
+     "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "drone-license-class-1-2-3-4",
+   "type": "guide",
+   "title": "드론 자격증 1종·2종·3종·4종 차이: 무게·나이·시험",
+   "url": "https://usannote.com/usanspec/guide/drone-license-class-1-2-3-4/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-11-13",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "항공안전법 2026년 11월 13일 시행본 제125조, 시행규칙 제306조",
+   "sources": [
+    {
+     "name": "찾기쉬운 생활법령정보 드론 조종자 증명",
+     "url": "https://www.easylaw.go.kr/"
+    },
+    {
+     "name": "한국교통안전공단 조종자 증명 시험 안내",
+     "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "electrical-engineer-exam-2027",
+   "type": "guide",
+   "title": "2027 전기기사 필기: 5과목·합격 기준·바뀐 점",
+   "url": "https://usannote.com/usanspec/guide/electrical-engineer-exam-2027/",
+   "category": "exam",
+   "last_checked": "2026-12-31",
+   "effective_from": "2027-01-01",
+   "effective_until": "2029-12-31",
+   "check_due": "2027-03-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "flight-approval-150m-25kg",
+   "type": "guide",
+   "title": "드론 비행승인이 필요한 경우: 150m·관제권·25kg",
+   "url": "https://usannote.com/usanspec/guide/flight-approval-150m-25kg/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-11-13",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "항공안전법 2026년 11월 13일 시행본 제127조·제129조, 시행규칙 제308조·제312조의2",
+   "sources": [
+    {
+     "name": "항공안전법(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/항공안전법"
+    },
+    {
+     "name": "항공안전법 시행규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/항공안전법시행규칙"
+    },
+    {
+     "name": "항공안전기술원 특별비행승인 안내",
+     "url": "https://www.kiast.or.kr/kr/sub06_06_01_02.do"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "guardrail-90cm-standard",
+   "type": "guide",
+   "title": "안전난간 설치기준: 90cm·120cm·60cm·10cm 정리",
+   "url": "https://usannote.com/usanspec/guide/guardrail-90cm-standard/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-12-31",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제13조",
+   "sources": [
+    {
+     "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "industrial-safety-exam-2027",
+   "type": "guide",
+   "title": "2027 산업안전기사 필기 개편: 5과목 100문항",
+   "url": "https://usannote.com/usanspec/guide/industrial-safety-exam-2027/",
+   "category": "exam",
+   "last_checked": "2026-12-31",
+   "effective_from": "2027-01-01",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "no-fly-zone-penalty-2026",
+   "type": "guide",
+   "title": "드론 비행금지구역 벌금과 과태료: 2026년 9월 개정 기준",
+   "url": "https://usannote.com/usanspec/guide/no-fly-zone-penalty-2026/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-11-13",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "항공안전법 2026년 11월 13일 시행본 제127조·제161조·제166조",
+   "sources": [
+    {
+     "name": "항공안전법 제161조",
+     "url": "https://www.law.go.kr/법령/항공안전법/제161조"
+    },
+    {
+     "name": "항공안전법 제166조",
+     "url": "https://www.law.go.kr/법령/항공안전법/제166조"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "rcd-30ma-003s",
+   "type": "guide",
+   "title": "감전방지용 누전차단기 기준: 30mA·0.03초",
+   "url": "https://usannote.com/usanspec/guide/rcd-30ma-003s/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-12-31",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제302조·제304조",
+   "sources": [
+    {
+     "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "scaffold-platform-40cm",
+   "type": "guide",
+   "title": "비계 작업발판 기준: 폭 40cm 이상, 틈 3cm 이하",
+   "url": "https://usannote.com/usanspec/guide/scaffold-platform-40cm/",
+   "category": "law",
+   "last_checked": "2026-12-31",
+   "effective_from": "2026-12-31",
+   "effective_until": null,
+   "check_due": "2027-03-31",
+   "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제44조·제56조·제60조",
+   "sources": [
+    {
+     "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+     "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "auto-4stroke",
+   "type": "cert",
+   "title": "4행정 엔진",
+   "url": "https://usannote.com/usanspec/cert/auto-4stroke/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "mech4",
+   "type": "cert",
+   "title": "4대 역학",
+   "url": "https://usannote.com/usanspec/cert/mech4/",
+   "category": "hub",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": "연결된 요약 5편 기준",
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "4cylinder-firing-order",
+   "type": "guide",
+   "title": "4기통 점화순서 1-3-4-2, 기통별 행정 찾는 법",
+   "url": "https://usannote.com/usanspec/guide/4cylinder-firing-order/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "4stroke-cycle-order",
+   "type": "guide",
+   "title": "4행정 사이클 순서와 원리: 흡입·압축·폭발·배기",
+   "url": "https://usannote.com/usanspec/guide/4stroke-cycle-order/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "4stroke-vs-2stroke",
+   "type": "guide",
+   "title": "4행정과 2행정 차이: 폭발 횟수·밸브·출력 비교",
+   "url": "https://usannote.com/usanspec/guide/4stroke-vs-2stroke/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "beam-deflection-formulas",
+   "type": "guide",
+   "title": "보 처짐 공식 4가지: 단순보·외팔보 비교",
+   "url": "https://usannote.com/usanspec/guide/beam-deflection-formulas/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "bernoulli-venturi",
+   "type": "guide",
+   "title": "베르누이 방정식: 조건과 벤투리관 계산 예제",
+   "url": "https://usannote.com/usanspec/guide/bernoulli-venturi/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "camber-caster-toe",
+   "type": "guide",
+   "title": "캠버·캐스터·토인 차이 한눈에 보기",
+   "url": "https://usannote.com/usanspec/guide/camber-caster-toe/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "can-termination-60ohm",
+   "type": "guide",
+   "title": "CAN 통신 종단저항이 60Ω인 이유와 진단법",
+   "url": "https://usannote.com/usanspec/guide/can-termination-60ohm/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "carnot-efficiency-kelvin",
+   "type": "guide",
+   "title": "카르노 효율 공식과 계산: 절대온도 K가 핵심",
+   "url": "https://usannote.com/usanspec/guide/carnot-efficiency-kelvin/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "compression-ratio-displacement",
+   "type": "guide",
+   "title": "압축비·배기량 계산 공식과 예제",
+   "url": "https://usannote.com/usanspec/guide/compression-ratio-displacement/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "daedong-gyunyeok-yeongjeong",
+   "type": "guide",
+   "title": "영정법·대동법·균역법 차이: 조선 후기 세금 정리",
+   "url": "https://usannote.com/usanspec/guide/daedong-gyunyeok-yeongjeong/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "우리역사넷(국사편찬위원회)",
+     "url": "https://contents.history.go.kr/"
+    },
+    {
+     "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+     "url": "https://www.historyexam.go.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "imjin-war-battle-order",
+   "type": "guide",
+   "title": "임진왜란 전투 순서와 3대 대첩 정리",
+   "url": "https://usannote.com/usanspec/guide/imjin-war-battle-order/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "우리역사넷(국사편찬위원회)",
+     "url": "https://contents.history.go.kr/"
+    },
+    {
+     "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+     "url": "https://www.historyexam.go.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "independence-army-1920s-timeline",
+   "type": "guide",
+   "title": "1920년대 무장 독립 투쟁 순서: 봉오동에서 3부까지",
+   "url": "https://usannote.com/usanspec/guide/independence-army-1920s-timeline/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "우리역사넷 교과서 용어 해설: 3부",
+     "url": "https://contents.history.go.kr/front/tg/view.do?treeId=0200&levelId=tg_004_2210&pageUnit=10"
+    },
+    {
+     "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+     "url": "https://www.historyexam.go.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "induction-motor-slip",
+   "type": "guide",
+   "title": "유도전동기 슬립·동기속도 공식과 계산 예제",
+   "url": "https://usannote.com/usanspec/guide/induction-motor-slip/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "joseon-four-purges-order",
+   "type": "guide",
+   "title": "조선 4대 사화 순서: 무오·갑자·기묘·을사",
+   "url": "https://usannote.com/usanspec/guide/joseon-four-purges-order/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "우리역사넷(국사편찬위원회)",
+     "url": "https://contents.history.go.kr/"
+    },
+    {
+     "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+     "url": "https://www.historyexam.go.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "natural-frequency-resonance",
+   "type": "guide",
+   "title": "고유진동수 공식과 공진: 감쇠비까지 정리",
+   "url": "https://usannote.com/usanspec/guide/natural-frequency-resonance/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "quadcopter-yaw-principle",
+   "type": "guide",
+   "title": "쿼드콥터 비행 원리: 스로틀·피치·롤·요",
+   "url": "https://usannote.com/usanspec/guide/quadcopter-yaw-principle/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "한국교통안전공단 조종자 증명 시험 안내",
+     "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "reynolds-number-laminar-turbulent",
+   "type": "guide",
+   "title": "레이놀즈수 공식과 층류·난류 기준",
+   "url": "https://usannote.com/usanspec/guide/reynolds-number-laminar-turbulent/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "rlc-resonance-frequency",
+   "type": "guide",
+   "title": "RLC 공진주파수 공식과 직렬·병렬 공진 차이",
+   "url": "https://usannote.com/usanspec/guide/rlc-resonance-frequency/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "three-phase-rotating-field-reverse",
+   "type": "guide",
+   "title": "3상 회전자계 원리와 역회전: 왜 2선만 바꿀까",
+   "url": "https://usannote.com/usanspec/guide/three-phase-rotating-field-reverse/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "torque-converter-stator",
+   "type": "guide",
+   "title": "토크컨버터 원리: 펌프·터빈·스테이터 역할",
+   "url": "https://usannote.com/usanspec/guide/torque-converter-stator/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "transformer-turns-ratio",
+   "type": "guide",
+   "title": "변압기 권수비 공식: 전압·전류·저항 환산",
+   "url": "https://usannote.com/usanspec/guide/transformer-turns-ratio/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "valve-overlap",
+   "type": "guide",
+   "title": "밸브 오버랩 뜻과 계산법: BTDC·ATDC 예제",
+   "url": "https://usannote.com/usanspec/guide/valve-overlap/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  },
+  {
+   "id": "vapor-lock-vs-fade",
+   "type": "guide",
+   "title": "베이퍼 록과 페이드 현상 차이, 원인과 대책",
+   "url": "https://usannote.com/usanspec/guide/vapor-lock-vs-fade/",
+   "category": "principle",
+   "last_checked": "2026-12-31",
+   "effective_from": null,
+   "effective_until": null,
+   "check_due": "2027-12-31",
+   "basis": null,
+   "sources": [
+    {
+     "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+     "url": "https://www.q-net.or.kr/"
+    }
+   ],
+   "note": null
+  }
+ ]
+}

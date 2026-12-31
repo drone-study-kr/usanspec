@@ -1,0 +1,563 @@
+[
+ {
+  "slug": "4stroke-cycle-order",
+  "cert": "auto-4stroke",
+  "title": "4행정 사이클 순서와 원리: 흡입·압축·폭발·배기",
+  "lab": "cert/auto-4stroke/",
+  "cta": "크랭크를 720° 직접 돌려 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "4stroke-vs-2stroke",
+  "cert": "auto-4stroke",
+  "title": "4행정과 2행정 차이: 폭발 횟수·밸브·출력 비교",
+  "lab": "cert/auto-4stroke/",
+  "cta": "4행정 단면부터 확인하기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "valve-overlap",
+  "cert": "auto-4stroke",
+  "title": "밸브 오버랩 뜻과 계산법: BTDC·ATDC 예제",
+  "lab": "cert/auto-4stroke/",
+  "cta": "오버랩 32° 구간을 눈으로 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "compression-ratio-displacement",
+  "cert": "auto-4stroke",
+  "title": "압축비·배기량 계산 공식과 예제",
+  "lab": "cert/auto-4stroke/",
+  "cta": "압축비 10 엔진의 단면 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "4cylinder-firing-order",
+  "cert": "auto-4stroke",
+  "title": "4기통 점화순서 1-3-4-2, 기통별 행정 찾는 법",
+  "lab": "cert/auto-4stroke/",
+  "cta": "한 기통의 행정 흐름 익히기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "auto-maintenance-exam-guide-2027",
+  "cert": "automaster",
+  "title": "2027 자동차정비산업기사 필기: 4과목·합격 기준",
+  "lab": "cert/automaster/#x1",
+  "cta": "모의고사 50문항으로 약한 과목 찾기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "torque-converter-stator",
+  "cert": "automaster",
+  "title": "토크컨버터 원리: 펌프·터빈·스테이터 역할",
+  "lab": "cert/automaster/#c2",
+  "cta": "토크컨버터 안의 오일 흐름 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "camber-caster-toe",
+  "cert": "automaster",
+  "title": "캠버·캐스터·토인 차이 한눈에 보기",
+  "lab": "cert/automaster/#c5",
+  "cta": "각도를 직접 움직여 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "vapor-lock-vs-fade",
+  "cert": "automaster",
+  "title": "베이퍼 록과 페이드 현상 차이, 원인과 대책",
+  "lab": "cert/automaster/#c6",
+  "cta": "유압 브레이크를 밟아 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "can-termination-60ohm",
+  "cert": "automaster",
+  "title": "CAN 통신 종단저항이 60Ω인 이유와 진단법",
+  "lab": "cert/automaster/#k5",
+  "cta": "CAN 신호 파형 움직여 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "industrial-safety-exam-2027",
+  "cert": "safety",
+  "title": "2027 산업안전기사 필기 개편: 5과목 100문항",
+  "lab": "cert/safety/?tab=quiz",
+  "cta": "2027 대비 빈출 20제 풀기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "guardrail-90cm-standard",
+  "cert": "safety",
+  "title": "안전난간 설치기준: 90cm·120cm·60cm·10cm 정리",
+  "lab": "cert/safety/?scene=1",
+  "cta": "난간과 안전대를 3D로 확인하기",
+  "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제13조",
+  "sources": [
+   {
+    "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+    "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "confined-space-oxygen-18",
+  "cert": "safety",
+  "title": "밀폐공간 적정공기 기준: 산소 18% 이상 23.5% 미만",
+  "lab": "cert/safety/?scene=2",
+  "cta": "산소농도가 떨어지는 과정 보기",
+  "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제618조·제619조의2·제620조·제623조·제640조·제643조",
+  "sources": [
+   {
+    "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+    "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "rcd-30ma-003s",
+  "cert": "safety",
+  "title": "감전방지용 누전차단기 기준: 30mA·0.03초",
+  "lab": "cert/safety/?scene=3",
+  "cta": "누전차단기가 끊는 순간 보기",
+  "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제302조·제304조",
+  "sources": [
+   {
+    "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+    "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "scaffold-platform-40cm",
+  "cert": "safety",
+  "title": "비계 작업발판 기준: 폭 40cm 이상, 틈 3cm 이하",
+  "lab": "cert/safety/?scene=1",
+  "cta": "2 m 이상 작업의 추락 방지 실험",
+  "basis": "산업안전보건기준에 관한 규칙 2026년 12월 31일 시행본(고용노동부령 제498호) 제44조·제56조·제60조",
+  "sources": [
+   {
+    "name": "산업안전보건기준에 관한 규칙(국가법령정보센터)",
+    "url": "https://www.law.go.kr/법령/산업안전보건기준에관한규칙"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "drone-instructor-requirements",
+  "cert": "drone",
+  "title": "드론 지도조종자 자격 조건: 만 18세·1종·100시간",
+  "lab": "cert/drone/",
+  "cta": "지도조종자 3D 시뮬레이터 열기",
+  "basis": "항공안전법 2026년 11월 13일 시행본, 한국교통안전공단 교육 안내",
+  "sources": [
+   {
+    "name": "한국교통안전공단 초경량비행장치 조종교육교관과정",
+    "url": "https://main.kotsa.or.kr/portal/contents.do?menuCode=02020400"
+   },
+   {
+    "name": "한국교통안전공단 조종자 증명 시험 안내",
+    "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "no-fly-zone-penalty-2026",
+  "cert": "drone",
+  "title": "드론 비행금지구역 벌금과 과태료: 2026년 9월 개정 기준",
+  "lab": "cert/drone/?scene=2",
+  "cta": "공역 지도에서 드론 옮겨 보기",
+  "basis": "항공안전법 2026년 11월 13일 시행본 제127조·제161조·제166조",
+  "sources": [
+   {
+    "name": "항공안전법 제161조",
+    "url": "https://www.law.go.kr/법령/항공안전법/제161조"
+   },
+   {
+    "name": "항공안전법 제166조",
+    "url": "https://www.law.go.kr/법령/항공안전법/제166조"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "flight-approval-150m-25kg",
+  "cert": "drone",
+  "title": "드론 비행승인이 필요한 경우: 150m·관제권·25kg",
+  "lab": "cert/drone/?scene=2",
+  "cta": "고도와 위치별 승인 여부 확인하기",
+  "basis": "항공안전법 2026년 11월 13일 시행본 제127조·제129조, 시행규칙 제308조·제312조의2",
+  "sources": [
+   {
+    "name": "항공안전법(국가법령정보센터)",
+    "url": "https://www.law.go.kr/법령/항공안전법"
+   },
+   {
+    "name": "항공안전법 시행규칙(국가법령정보센터)",
+    "url": "https://www.law.go.kr/법령/항공안전법시행규칙"
+   },
+   {
+    "name": "항공안전기술원 특별비행승인 안내",
+    "url": "https://www.kiast.or.kr/kr/sub06_06_01_02.do"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "drone-license-class-1-2-3-4",
+  "cert": "drone",
+  "title": "드론 자격증 1종·2종·3종·4종 차이: 무게·나이·시험",
+  "lab": "cert/drone/?tab=quiz",
+  "cta": "기출형 20제로 규정 점검하기",
+  "basis": "항공안전법 2026년 11월 13일 시행본 제125조, 시행규칙 제306조",
+  "sources": [
+   {
+    "name": "찾기쉬운 생활법령정보 드론 조종자 증명",
+    "url": "https://www.easylaw.go.kr/"
+   },
+   {
+    "name": "한국교통안전공단 조종자 증명 시험 안내",
+    "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "quadcopter-yaw-principle",
+  "cert": "drone",
+  "title": "쿼드콥터 비행 원리: 스로틀·피치·롤·요",
+  "lab": "cert/drone/?scene=1",
+  "cta": "스틱을 움직여 로터 회전수 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "한국교통안전공단 조종자 증명 시험 안내",
+    "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "korean-history-exam-grade-2027",
+  "cert": "history",
+  "title": "2027 한능검 심화: 등급 점수·문항 수·시험 일정",
+  "lab": "cert/history/?tab=quiz",
+  "cta": "심화 형식 30제로 점수 확인하기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+    "url": "https://www.historyexam.go.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "joseon-four-purges-order",
+  "cert": "history",
+  "title": "조선 4대 사화 순서: 무오·갑자·기묘·을사",
+  "lab": "cert/history/?tab=cards&card=19",
+  "cta": "암기카드 19번 ‘네 번의 사화’ 열기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "우리역사넷(국사편찬위원회)",
+    "url": "https://contents.history.go.kr/"
+   },
+   {
+    "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+    "url": "https://www.historyexam.go.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "daedong-gyunyeok-yeongjeong",
+  "cert": "history",
+  "title": "영정법·대동법·균역법 차이: 조선 후기 세금 정리",
+  "lab": "cert/history/?tab=cards&card=23",
+  "cta": "암기카드 23번 ‘조선 후기의 세금’ 열기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "우리역사넷(국사편찬위원회)",
+    "url": "https://contents.history.go.kr/"
+   },
+   {
+    "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+    "url": "https://www.historyexam.go.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "independence-army-1920s-timeline",
+  "cert": "history",
+  "title": "1920년대 무장 독립 투쟁 순서: 봉오동에서 3부까지",
+  "lab": "cert/history/?era=18",
+  "cta": "일제 강점기 전투를 지도에서 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "우리역사넷 교과서 용어 해설: 3부",
+    "url": "https://contents.history.go.kr/front/tg/view.do?treeId=0200&levelId=tg_004_2210&pageUnit=10"
+   },
+   {
+    "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+    "url": "https://www.historyexam.go.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "imjin-war-battle-order",
+  "cert": "history",
+  "title": "임진왜란 전투 순서와 3대 대첩 정리",
+  "lab": "cert/history/?era=14",
+  "cta": "임진왜란 전투를 3D 지도에서 따라가기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "우리역사넷(국사편찬위원회)",
+    "url": "https://contents.history.go.kr/"
+   },
+   {
+    "name": "한국사능력검정시험 공식 누리집(국사편찬위원회)",
+    "url": "https://www.historyexam.go.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "carnot-efficiency-kelvin",
+  "cert": "mech4",
+  "title": "카르노 효율 공식과 계산: 절대온도 K가 핵심",
+  "lab": "cert/mech4/?scene=1",
+  "cta": "열원 온도를 바꿔 효율 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "bernoulli-venturi",
+  "cert": "mech4",
+  "title": "베르누이 방정식: 조건과 벤투리관 계산 예제",
+  "lab": "cert/mech4/?scene=2",
+  "cta": "관을 좁혀 압력이 떨어지는 모습 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "beam-deflection-formulas",
+  "cert": "mech4",
+  "title": "보 처짐 공식 4가지: 단순보·외팔보 비교",
+  "lab": "cert/mech4/?scene=3",
+  "cta": "하중을 걸어 처짐과 응력 색 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "natural-frequency-resonance",
+  "cert": "mech4",
+  "title": "고유진동수 공식과 공진: 감쇠비까지 정리",
+  "lab": "cert/mech4/?scene=4",
+  "cta": "공진에 맞춰 진폭이 커지는 모습 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "reynolds-number-laminar-turbulent",
+  "cert": "mech4",
+  "title": "레이놀즈수 공식과 층류·난류 기준",
+  "lab": "cert/mech4/?scene=2",
+  "cta": "유량을 바꿔 유속 변화 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "electrical-engineer-exam-2027",
+  "cert": "electric",
+  "title": "2027 전기기사 필기: 5과목·합격 기준·바뀐 점",
+  "lab": "cert/electric/?tab=quiz",
+  "cta": "기출형 20제로 계산 실력 확인하기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "rlc-resonance-frequency",
+  "cert": "electric",
+  "title": "RLC 공진주파수 공식과 직렬·병렬 공진 차이",
+  "lab": "cert/electric/?scene=1",
+  "cta": "주파수를 돌려 공진점 찾기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "induction-motor-slip",
+  "cert": "electric",
+  "title": "유도전동기 슬립·동기속도 공식과 계산 예제",
+  "lab": "cert/electric/?scene=2",
+  "cta": "회전자가 뒤처지는 모습 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "transformer-turns-ratio",
+  "cert": "electric",
+  "title": "변압기 권수비 공식: 전압·전류·저항 환산",
+  "lab": "cert/electric/?scene=3",
+  "cta": "권수를 바꿔 전압과 전류 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ },
+ {
+  "slug": "three-phase-rotating-field-reverse",
+  "cert": "electric",
+  "title": "3상 회전자계 원리와 역회전: 왜 2선만 바꿀까",
+  "lab": "cert/electric/?scene=2",
+  "cta": "2선을 바꿔 역회전시켜 보기",
+  "basis": "",
+  "sources": [
+   {
+    "name": "큐넷(한국산업인력공단) 종목별 출제기준",
+    "url": "https://www.q-net.or.kr/"
+   }
+  ],
+  "last_checked": "2026-12-31"
+ }
+]

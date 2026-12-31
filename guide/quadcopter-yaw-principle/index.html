@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://usannote.com/usanspec/guide/quadcopter-yaw-principle/">
 <link rel="icon" type="image/svg+xml" href="https://usannote.com/usanspec/assets/icon.svg">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0B172B">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="article"><meta property="og:site_name" content="우산스펙"><meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="쿼드콥터 비행 원리: 스로틀·피치·롤·요"><meta property="og:description" content="쿼드콥터는 네 로터의 회전수 차이로 움직입니다. 전진하면 뒤 로터가, 오른쪽으로 회전하면 반시계 로터가 빨라지는 이유를 정리했습니다.">
 <meta property="og:url" content="https://usannote.com/usanspec/guide/quadcopter-yaw-principle/"><meta property="og:image" content="https://usannote.com/usanspec/assets/og-drone.jpg">
@@ -110,56 +110,16 @@
  ]
 }
 </script>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#F8F4E9;color:#14233B;font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
-.us-top{background:#0B172B}
-.us-top nav{max-width:760px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:15px;color:#B9C6D8}
-.us-top a{color:#F6EFDD;text-decoration:none;padding:10px 0}
-.us-top .us-logo{color:#F4C95D;font-weight:700}
-main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
-.us-faq h1{font-size:clamp(26px,6.4vw,36px);line-height:1.35;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
-.us-faq h2,.us-rel h2{font-size:21px;line-height:1.45;margin:44px 0 12px}
-.us-faq p,.us-faq ul,.us-faq ol{margin:0 0 14px}
-.us-faq ul,.us-faq ol,.us-rel ul{padding-left:1.3em}
-.us-faq li,.us-rel li{margin:5px 0}
-.us-faq a,.us-rel a{color:#1D4E89;text-underline-offset:3px}
-.us-ans{font-size:19px;line-height:1.75}
-.us-ans strong{background:linear-gradient(transparent 62%,#F9DE93 62%)}
-.us-faq .us-cta{display:grid;grid-template-columns:240px 1fr;margin:24px 0 14px;background:#0B172B;color:#F6EFDD;text-decoration:none;border-radius:10px;overflow:hidden}
-.us-cta img{width:100%;height:100%;object-fit:contain;display:block;background:#14294A}
-.us-ct{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;line-height:1.55}
-.us-ct b{color:#F4C95D;font-size:19px}
-.us-ct span{font-size:16px}
-.us-ct i{font-style:normal;font-size:14px;color:#B9C6D8}
-.us-nb{white-space:nowrap}
-.us-more{font-size:16px}
-.us-tw{overflow-x:auto;margin:0 0 12px}
-.us-faq table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums}
-.us-faq th,.us-faq td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9D0B8}
-.us-faq thead th{background:#14294A;color:#F6EFDD;border:0;font-weight:600}
-.us-faq tbody th{font-weight:600}
-.us-note{font-size:15px;color:#4A586E}
-.us-faq .us-f{background:#EFE7D1;padding:12px 16px;border-radius:6px;font-weight:600}
-.us-trap{background:#FBE3DA;border-radius:10px;padding:18px 20px 6px;margin:40px 0 0}
-.us-faq .us-trap h2{margin:0 0 6px;font-size:18px;color:#8E2F14}
-.us-qa h3{font-size:17px;line-height:1.55;margin:22px 0 4px}
-.us-qa p{margin:0 0 16px;padding-bottom:18px;border-bottom:1px solid #D9D0B8}
-.us-faq .us-go a{display:block;background:#F4C95D;color:#0B172B;text-align:center;font-weight:700;text-decoration:none;padding:15px 18px;border-radius:8px;margin-top:28px}
-.us-src{margin-top:34px;font-size:14px;line-height:1.7;color:#4A586E}
-.us-src p{margin:0 0 6px}
-a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2px}
-@media(max-width:600px){.us-faq .us-cta{grid-template-columns:1fr}.us-cta img{height:auto;aspect-ratio:1200/630}.us-faq th,.us-faq td{padding:9px 9px}.us-faq table{font-size:15px}}
-</style>
+<!--us:css--><link rel="stylesheet" href="https://usannote.com/usanspec/assets/site.css?v=0f8ca86b"><!--/us:css-->
 </head>
-<body>
-<header class="us-top"><nav aria-label="현재 위치"><a class="us-logo" href="https://usannote.com/usanspec/">우산스펙</a><a href="../">자격증 요약</a><span>드론 지도조종자</span></nav></header>
+<body class="s-doc" data-page="guide/quadcopter-yaw-principle">
+<!--us:top--><header class="s-bar" lang="ko"><nav aria-label="우산스펙"><a class="s-logo" href="https://usannote.com/usanspec/"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 3v4"/><path d="M6 34.5A26 26 0 0 1 58 34.5q-4.3-4.6-8.7 0-4.3-4.6-8.6 0-4.4-4.6-8.7 0-4.3-4.6-8.7 0-4.3-4.6-8.6 0-4.4-4.6-8.7 0z"/><path d="M32 35v18a6 6 0 0 1-12 0v-1"/></g><g fill="#1D5FD1"><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(0 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(45 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(90 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(135 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(180 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(225 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(270 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(315 32 24)"/><path fill-rule="evenodd" d="M32 16.4a7.6 7.6 0 1 0 0 15.2 7.6 7.6 0 0 0 0-15.2zm0 4.6a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></svg>우산스펙</a><a href="https://usannote.com/usanspec/#certs">종목</a><a href="https://usannote.com/usanspec/guide/">요약 35편</a><a class="s-here" href="https://usannote.com/usanspec/guide/#drone">드론</a></nav></header><!--/us:top-->
 <main>
 <!-- us-faq section start -->
 <section class="us-faq" id="quadcopter-yaw-principle" aria-labelledby="t-quadcopter-yaw-principle">
 <h1 id="t-quadcopter-yaw-principle">쿼드콥터 비행 원리: 스로틀·피치·롤·요</h1>
 <p class="us-ans">쿼드콥터는 <strong>네 로터의 회전수 차이</strong>로 움직입니다. 오른쪽으로 제자리 회전(요)할 때는 <strong>반시계 방향 로터 2개</strong>가 빨라집니다. 기체가 로터 회전의 <strong>반대 방향</strong>으로 힘을 받기 때문입니다.</p>
-<a class="us-cta" href="https://usannote.com/usanspec/cert/drone/?scene=1"><img src="https://usannote.com/usanspec/assets/og-drone.jpg" width="1200" height="630" alt="드론 지도조종자 3D 학습 화면" decoding="async"><span class="us-ct"><b>스틱을 움직여 로터 회전수 보기</b><span>피치, 롤, 요를 넣을 때 어느 로터가 빨라지는지 확인하세요.</span><i>설치 없이 브라우저에서 열기</i></span></a>
+<a class="us-cta" href="https://usannote.com/usanspec/cert/drone/?scene=1" data-cta="guide_top"><img src="https://usannote.com/usanspec/assets/og-drone.jpg" width="1200" height="630" alt="드론 지도조종자 3D 학습 화면" decoding="async"><span class="us-ct"><b>스틱을 움직여 로터 회전수 보기</b><span>피치, 롤, 요를 넣을 때 어느 로터가 빨라지는지 확인하세요.</span><i>무료 실습 시작</i></span></a>
 <h2>한눈에 보는 표</h2>
 <div class="us-tw" tabindex="0" role="region" aria-label="조작 표"><table><thead><tr><th scope="col">조작</th><th scope="col">빨라지는 로터</th><th scope="col">기체의 움직임</th></tr></thead><tbody><tr><th scope="row">스로틀 올림</th><td>네 로터 모두</td><td>상승</td></tr><tr><th scope="row">피치 전진</th><td>뒤 로터 2개</td><td>앞으로 기울어 전진</td></tr><tr><th scope="row">롤 오른쪽</th><td>왼쪽 로터 2개</td><td>오른쪽으로 기울어 이동</td></tr><tr><th scope="row">요 오른쪽</th><td>반시계 로터 2개</td><td>제자리에서 시계 방향 회전</td></tr></tbody></table></div>
 <h2>반토크를 한 문장으로</h2>
@@ -168,11 +128,12 @@ a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2p
 <div class="us-tw" tabindex="0" role="region" aria-label="모드 표"><table><thead><tr><th scope="col">모드</th><th scope="col">제어하는 것</th><th scope="col">바람이 불면</th></tr></thead><tbody><tr><th scope="row">Acro</th><td>각속도</td><td>조종자가 모두 보정</td></tr><tr><th scope="row">ATTI</th><td>자세각</td><td>기체가 떠내려감</td></tr><tr><th scope="row">GPS</th><td>속도와 위치</td><td>제자리로 돌아오려 함</td></tr></tbody></table></div>
 <div class="us-trap"><h2>시험 함정</h2><p>‘오른쪽으로 회전하면 오른쪽 로터가 빨라진다’는 틀린 말입니다. 위치가 아니라 <strong>회전 방향</strong>이 같은 대각선 로터끼리 묶어 생각하세요.</p></div>
 <h2>자주 묻는 질문</h2><div class="us-qa"><h3>드론이 오른쪽으로 회전할 때 빨라지는 로터는 무엇인가요?</h3><p>반시계 방향으로 도는 로터 2개입니다. 기체는 그 반대인 시계 방향으로 돕니다.</p><h3>드론이 앞으로 나아갈 때는 어느 로터가 빨라지나요?</h3><p>뒤쪽 로터 2개가 빨라져 기체가 앞으로 기울어집니다.</p><h3>ATTI 모드와 GPS 모드는 무엇이 다른가요?</h3><p>ATTI는 자세각만 잡아 바람에 떠내려가고, GPS는 위치까지 잡아 제자리를 지킵니다.</p><h3>블레이드 속도가 2배가 되면 양력은 몇 배가 되나요?</h3><p>다른 조건이 같으면 양력은 속도의 제곱에 비례하므로 4배가 됩니다.</p></div>
-<p class="us-go"><a href="https://usannote.com/usanspec/cert/drone/?scene=1">스틱을 움직여 로터 회전수 보기</a></p>
-<footer class="us-src"><p>출처: <a href="https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100" rel="noopener">한국교통안전공단 조종자 증명 시험 안내</a></p><p>내용 확인일 <time datetime="2026-12-31">2026년 12월 31일</time>. 법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer>
+<!--us:go--><p class="us-go"><a class="s-btn on" href="https://usannote.com/usanspec/cert/drone/?scene=1" data-cta="guide_lab">무료 실습 시작</a><a class="s-btn" href="https://usannote.com/usanspec/cert/drone/?tab=quiz" data-cta="guide_quiz">기출형 20제 풀기</a></p><!--/us:go-->
+<!--us:src--><footer class="us-src"><ul class="s-badge" data-check-due="2027-12-31"><li><b>최종 확인일</b><time datetime="2026-12-31">2026년 12월 31일</time></li><li class="due"><b data-due-label>다음 확인 기한</b><time datetime="2027-12-31">2027년 12월 31일</time></li></ul><p>출처: <a href="https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100" rel="noopener">한국교통안전공단 조종자 증명 시험 안내</a></p><p>법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer><!--/us:src-->
 </section>
 <!-- us-faq section end -->
 <nav class="us-rel" aria-labelledby="r-quadcopter-yaw-principle"><h2 id="r-quadcopter-yaw-principle">드론 지도조종자 요약 더 보기</h2><ul><li><a href="../drone-instructor-requirements/">드론 지도조종자 자격 조건: 만 18세·1종·100시간</a></li><li><a href="../no-fly-zone-penalty-2026/">드론 비행금지구역 벌금과 과태료: 2026년 9월 개정 기준</a></li><li><a href="../flight-approval-150m-25kg/">드론 비행승인이 필요한 경우: 150m·관제권·25kg</a></li><li><a href="../drone-license-class-1-2-3-4/">드론 자격증 1종·2종·3종·4종 차이: 무게·나이·시험</a></li></ul></nav>
 </main>
+<!--us:foot--><footer class="s-foot" lang="ko"><div><ul><li><a href="https://usannote.com/usanspec/cert/automaster/">자동차정비</a></li><li><a href="https://usannote.com/usanspec/cert/auto-4stroke/">4행정 엔진</a></li><li><a href="https://usannote.com/usanspec/cert/electric/">전기공학</a></li><li><a href="https://usannote.com/usanspec/cert/safety/">산업안전기사</a></li><li><a href="https://usannote.com/usanspec/cert/drone/">드론</a></li><li><a href="https://usannote.com/usanspec/cert/history/">한능검</a></li><li><a href="https://usannote.com/usanspec/cert/mech4/">4대 역학</a></li><li><a href="https://usannote.com/usanspec/guide/">요약 35편</a></li></ul><ul class="s-fam"><li><a href="https://usannote.com/">Usan Note 제공</a></li><li><a href="https://usannote.com/contact.html">문의</a></li><li><a href="https://usannote.com/privacy.html">개인정보처리방침</a></li><li><a href="https://usannote.com/terms.html">이용약관</a></li></ul></div></footer><script src="https://usannote.com/usanspec/assets/site-config.js?v=46d29589"></script><script src="https://usannote.com/usanspec/assets/site.js?v=a9fe9311"></script><!--/us:foot-->
 </body>
 </html>

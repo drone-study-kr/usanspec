@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://usannote.com/usanspec/guide/reynolds-number-laminar-turbulent/">
 <link rel="icon" type="image/svg+xml" href="https://usannote.com/usanspec/assets/icon.svg">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0B172B">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="article"><meta property="og:site_name" content="우산스펙"><meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="레이놀즈수 공식과 층류·난류 기준"><meta property="og:description" content="레이놀즈수는 유속×지름÷동점성계수입니다. 관 흐름은 약 2,100 이하 층류, 4,000 이상 난류입니다. 지름 100mm 관 예제를 풀이합니다.">
 <meta property="og:url" content="https://usannote.com/usanspec/guide/reynolds-number-laminar-turbulent/"><meta property="og:image" content="https://usannote.com/usanspec/assets/og-mech4.jpg">
@@ -110,56 +110,16 @@
  ]
 }
 </script>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#F8F4E9;color:#14233B;font:17px/1.75 Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word;-webkit-text-size-adjust:100%}
-.us-top{background:#0B172B}
-.us-top nav{max-width:760px;margin:0 auto;padding:6px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:15px;color:#B9C6D8}
-.us-top a{color:#F6EFDD;text-decoration:none;padding:10px 0}
-.us-top .us-logo{color:#F4C95D;font-weight:700}
-main{max-width:760px;margin:0 auto;padding:32px 20px 64px}
-.us-faq h1{font-size:clamp(26px,6.4vw,36px);line-height:1.35;margin:0 0 18px;letter-spacing:-.01em;text-wrap:balance}
-.us-faq h2,.us-rel h2{font-size:21px;line-height:1.45;margin:44px 0 12px}
-.us-faq p,.us-faq ul,.us-faq ol{margin:0 0 14px}
-.us-faq ul,.us-faq ol,.us-rel ul{padding-left:1.3em}
-.us-faq li,.us-rel li{margin:5px 0}
-.us-faq a,.us-rel a{color:#1D4E89;text-underline-offset:3px}
-.us-ans{font-size:19px;line-height:1.75}
-.us-ans strong{background:linear-gradient(transparent 62%,#F9DE93 62%)}
-.us-faq .us-cta{display:grid;grid-template-columns:240px 1fr;margin:24px 0 14px;background:#0B172B;color:#F6EFDD;text-decoration:none;border-radius:10px;overflow:hidden}
-.us-cta img{width:100%;height:100%;object-fit:contain;display:block;background:#14294A}
-.us-ct{padding:18px 20px;display:flex;flex-direction:column;justify-content:center;gap:4px;line-height:1.55}
-.us-ct b{color:#F4C95D;font-size:19px}
-.us-ct span{font-size:16px}
-.us-ct i{font-style:normal;font-size:14px;color:#B9C6D8}
-.us-nb{white-space:nowrap}
-.us-more{font-size:16px}
-.us-tw{overflow-x:auto;margin:0 0 12px}
-.us-faq table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.55;font-variant-numeric:tabular-nums}
-.us-faq th,.us-faq td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #D9D0B8}
-.us-faq thead th{background:#14294A;color:#F6EFDD;border:0;font-weight:600}
-.us-faq tbody th{font-weight:600}
-.us-note{font-size:15px;color:#4A586E}
-.us-faq .us-f{background:#EFE7D1;padding:12px 16px;border-radius:6px;font-weight:600}
-.us-trap{background:#FBE3DA;border-radius:10px;padding:18px 20px 6px;margin:40px 0 0}
-.us-faq .us-trap h2{margin:0 0 6px;font-size:18px;color:#8E2F14}
-.us-qa h3{font-size:17px;line-height:1.55;margin:22px 0 4px}
-.us-qa p{margin:0 0 16px;padding-bottom:18px;border-bottom:1px solid #D9D0B8}
-.us-faq .us-go a{display:block;background:#F4C95D;color:#0B172B;text-align:center;font-weight:700;text-decoration:none;padding:15px 18px;border-radius:8px;margin-top:28px}
-.us-src{margin-top:34px;font-size:14px;line-height:1.7;color:#4A586E}
-.us-src p{margin:0 0 6px}
-a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2px}
-@media(max-width:600px){.us-faq .us-cta{grid-template-columns:1fr}.us-cta img{height:auto;aspect-ratio:1200/630}.us-faq th,.us-faq td{padding:9px 9px}.us-faq table{font-size:15px}}
-</style>
+<!--us:css--><link rel="stylesheet" href="https://usannote.com/usanspec/assets/site.css?v=0f8ca86b"><!--/us:css-->
 </head>
-<body>
-<header class="us-top"><nav aria-label="현재 위치"><a class="us-logo" href="https://usannote.com/usanspec/">우산스펙</a><a href="../">자격증 요약</a><span>기계 4대 역학</span></nav></header>
+<body class="s-doc" data-page="guide/reynolds-number-laminar-turbulent">
+<!--us:top--><header class="s-bar" lang="ko"><nav aria-label="우산스펙"><a class="s-logo" href="https://usannote.com/usanspec/"><svg viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path d="M32 3v4"/><path d="M6 34.5A26 26 0 0 1 58 34.5q-4.3-4.6-8.7 0-4.3-4.6-8.6 0-4.4-4.6-8.7 0-4.3-4.6-8.7 0-4.3-4.6-8.6 0-4.4-4.6-8.7 0z"/><path d="M32 35v18a6 6 0 0 1-12 0v-1"/></g><g fill="#1D5FD1"><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(0 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(45 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(90 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(135 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(180 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(225 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(270 32 24)"/><rect x="30.4" y="13.4" width="3.2" height="4.4" rx=".8" transform="rotate(315 32 24)"/><path fill-rule="evenodd" d="M32 16.4a7.6 7.6 0 1 0 0 15.2 7.6 7.6 0 0 0 0-15.2zm0 4.6a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/></g></svg>우산스펙</a><a href="https://usannote.com/usanspec/#certs">종목</a><a href="https://usannote.com/usanspec/guide/">요약 35편</a><a class="s-here" href="https://usannote.com/usanspec/guide/#mech4">4대 역학</a></nav></header><!--/us:top-->
 <main>
 <!-- us-faq section start -->
 <section class="us-faq" id="reynolds-number-laminar-turbulent" aria-labelledby="t-reynolds-number-laminar-turbulent">
 <h1 id="t-reynolds-number-laminar-turbulent">레이놀즈수 공식과 층류·난류 기준</h1>
 <p class="us-ans">레이놀즈수는 <strong>Re = v × D ÷ ν</strong> 입니다. 원형 관에서는 약 <strong>2,100 이하면 층류</strong>, <strong>4,000 이상이면 난류</strong>이고 그 사이는 천이 구역입니다.</p>
-<a class="us-cta" href="https://usannote.com/usanspec/cert/mech4/?scene=2"><img src="https://usannote.com/usanspec/assets/og-mech4.jpg" width="1200" height="630" alt="기계 4대 역학 3D 학습 화면" decoding="async"><span class="us-ct"><b>유량을 바꿔 유속 변화 보기</b><span>관 지름과 유량이 유속을 어떻게 바꾸는지 먼저 확인하세요.</span><i>설치 없이 브라우저에서 열기</i></span></a>
+<a class="us-cta" href="https://usannote.com/usanspec/cert/mech4/?scene=2" data-cta="guide_top"><img src="https://usannote.com/usanspec/assets/og-mech4.jpg" width="1200" height="630" alt="기계 4대 역학 3D 학습 화면" decoding="async"><span class="us-ct"><b>유량을 바꿔 유속 변화 보기</b><span>관 지름과 유량이 유속을 어떻게 바꾸는지 먼저 확인하세요.</span><i>무료 실습 시작</i></span></a>
 <p class="us-more"><a href="https://usannote.com/usanspec/cert/mech4/?tab=quiz">레이놀즈수 문제 풀기</a></p>
 <h2>한눈에 보는 표</h2>
 <div class="us-tw" tabindex="0" role="region" aria-label="구분 표"><table><thead><tr><th scope="col">구분</th><th scope="col">레이놀즈수(원형 관)</th><th scope="col">흐름의 모습</th></tr></thead><tbody><tr><th scope="row">층류</th><td>약 2,100 이하</td><td>층을 이루어 가지런히 흐름</td></tr><tr><th scope="row">천이 구역</th><td>2,100~4,000</td><td>층류와 난류가 오감</td></tr><tr><th scope="row">난류</th><td>4,000 이상</td><td>소용돌이가 섞이며 흐름</td></tr></tbody></table></div>
@@ -172,11 +132,12 @@ a:focus-visible,.us-tw:focus-visible{outline:3px solid #C98A00;outline-offset:2p
 <p>점성계수 μ를 주면 밀도까지 써서 <strong>Re = ρvD ÷ μ</strong> 로 계산합니다. 동점성계수와는 ν = μ ÷ ρ 관계입니다. 층류에서는 관마찰계수를 <strong>f = 64 ÷ Re</strong> 로 구할 수 있습니다.</p>
 <div class="us-trap"><h2>시험 함정</h2><p>지름을 mm 그대로 넣으면 1,000배 큰 값이 나옵니다. <strong>m로 바꾸는 것</strong>이 첫 단계입니다.</p></div>
 <h2>자주 묻는 질문</h2><div class="us-qa"><h3>레이놀즈수는 무엇을 나타내나요?</h3><p>관성력과 점성력의 비입니다. 클수록 난류가 되기 쉽습니다.</p><h3>관에서 층류와 난류를 나누는 레이놀즈수는 얼마인가요?</h3><p>약 2,100 이하면 층류, 4,000 이상이면 난류로 봅니다.</p><h3>층류의 관마찰계수 공식은 무엇인가요?</h3><p>원형 관에서 64 ÷ Re입니다.</p><h3>점성계수와 동점성계수는 무엇이 다른가요?</h3><p>동점성계수는 점성계수를 밀도로 나눈 값입니다.</p></div>
-<p class="us-go"><a href="https://usannote.com/usanspec/cert/mech4/?scene=2">유량을 바꿔 유속 변화 보기</a></p>
-<footer class="us-src"><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>내용 확인일 <time datetime="2026-12-31">2026년 12월 31일</time>. 법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer>
+<!--us:go--><p class="us-go"><a class="s-btn on" href="https://usannote.com/usanspec/cert/mech4/?scene=2" data-cta="guide_lab">무료 실습 시작</a><a class="s-btn" href="https://usannote.com/usanspec/cert/mech4/?tab=quiz" data-cta="guide_quiz">기출형 20제 풀기</a></p><!--/us:go-->
+<!--us:src--><footer class="us-src"><ul class="s-badge" data-check-due="2027-12-31"><li><b>최종 확인일</b><time datetime="2026-12-31">2026년 12월 31일</time></li><li class="due"><b data-due-label>다음 확인 기한</b><time datetime="2027-12-31">2027년 12월 31일</time></li></ul><p>출처: <a href="https://www.q-net.or.kr/" rel="noopener">큐넷(한국산업인력공단) 종목별 출제기준</a></p><p>법령과 시험 일정은 바뀔 수 있으니 응시 전에 공식 원문을 확인하세요.</p></footer><!--/us:src-->
 </section>
 <!-- us-faq section end -->
 <nav class="us-rel" aria-labelledby="r-reynolds-number-laminar-turbulent"><h2 id="r-reynolds-number-laminar-turbulent">기계 4대 역학 요약 더 보기</h2><ul><li><a href="../carnot-efficiency-kelvin/">카르노 효율 공식과 계산: 절대온도 K가 핵심</a></li><li><a href="../bernoulli-venturi/">베르누이 방정식: 조건과 벤투리관 계산 예제</a></li><li><a href="../beam-deflection-formulas/">보 처짐 공식 4가지: 단순보·외팔보 비교</a></li><li><a href="../natural-frequency-resonance/">고유진동수 공식과 공진: 감쇠비까지 정리</a></li></ul></nav>
 </main>
+<!--us:foot--><footer class="s-foot" lang="ko"><div><ul><li><a href="https://usannote.com/usanspec/cert/automaster/">자동차정비</a></li><li><a href="https://usannote.com/usanspec/cert/auto-4stroke/">4행정 엔진</a></li><li><a href="https://usannote.com/usanspec/cert/electric/">전기공학</a></li><li><a href="https://usannote.com/usanspec/cert/safety/">산업안전기사</a></li><li><a href="https://usannote.com/usanspec/cert/drone/">드론</a></li><li><a href="https://usannote.com/usanspec/cert/history/">한능검</a></li><li><a href="https://usannote.com/usanspec/cert/mech4/">4대 역학</a></li><li><a href="https://usannote.com/usanspec/guide/">요약 35편</a></li></ul><ul class="s-fam"><li><a href="https://usannote.com/">Usan Note 제공</a></li><li><a href="https://usannote.com/contact.html">문의</a></li><li><a href="https://usannote.com/privacy.html">개인정보처리방침</a></li><li><a href="https://usannote.com/terms.html">이용약관</a></li></ul></div></footer><script src="https://usannote.com/usanspec/assets/site-config.js?v=46d29589"></script><script src="https://usannote.com/usanspec/assets/site.js?v=a9fe9311"></script><!--/us:foot-->
 </body>
 </html>
