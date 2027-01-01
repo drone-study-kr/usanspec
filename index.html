@@ -158,6 +158,6 @@ $("#langs button").forEach(b=>{b.onclick=()=>set(b.dataset.l,true)});
 $("[data-tab]").forEach(a=>a.addEventListener("click",()=>$("[data-tab]").forEach(b=>b.setAttribute("aria-current",String(b===a)))));
 let l=new URLSearchParams(location.search).get("lang"),p=null;try{p=localStorage.getItem(K)}catch{}
 if(l&&(T[l]||l==="ko"))set(l,true);else set(p||"ko",false)})()</script>
-<script src="https://usannote.com/usanspec/assets/site-config.js?v=cf8f23fc"></script><script src="https://usannote.com/usanspec/assets/site.js?v=a9fe9311"></script>
+<script src="https://usannote.com/usanspec/assets/site-config.js?v=40e1e21b"></script><script src="https://usannote.com/usanspec/assets/site.js?v=77a5c57a"></script>
 </body>
 </html>
