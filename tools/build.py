@@ -106,23 +106,35 @@ def hub(c):
 
 # 실습 앱은 화면 맨 위를 기준으로 좌표를 잰다. 페이지를 내린 상태에서도 같은 값이 나오게 맞춘다.
 PRE = '''<script>(()=>{const s=document.querySelector("#ui #stage");if(s)s.getBoundingClientRect=function(){const r=Element.prototype.getBoundingClientRect.call(this);return new DOMRect(r.x+scrollX,r.y+scrollY,r.width,r.height)};addEventListener("keydown",e=>{if(e.code==="Space"&&scrollY>innerHeight/2)e.stopImmediatePropagation()},true)})()</script>'''
+HEAD = re.compile(r"<!--us:head-->.*?<!--/us:head-->", re.S)
+# 실습 앱의 시작. 한능검은 tools/history-hub/inject.py 가 <script> 바로 뒤에 /*hub*/ 표시를 남긴다.
+APP = re.compile(r"<script>(?:/\*[^*]*\*/)?\(\(\)=>\{")
 strip = lambda s: re.sub(r"\n?<!--us:([a-z]+)-->.*?<!--/us:\1-->", "", s, flags=re.S)
 
 
 def cert_page(c):
     p = f'cert/{c["id"]}/index.html'
-    s = strip(rd(p))
+    s = rd(p)
+    # 공용 CSS는 있던 자리에 그대로 둔다. 뒤에 오는 페이지 전용 <style>(한능검 #hub-atlas 등)이 이겨야 하므로 차례를 바꾸지 않는다.
+    head, n = HEAD.subn(lambda m: "\0", s, count=1)
+    s = strip(head)
     s = s.replace('<meta name="theme-color" content="#0B172B">', '<meta name="theme-color" content="#FFFFFF">', 1)
     if c["id"] == "automaster":
         s = s.replace("<title>AutoMaster Bible · 우산노트</title>", "<title>AutoMaster Bible · 우산스펙</title>", 1)
         s = s.replace('<b data-t="brand">우산노트</b>', '<b data-t="brand">우산스펙</b>', 1)
         s = s.replace('brand:["우산노트","USANNOTE","USANNOTE","USANNOTE","USANNOTE"]', 'brand:["우산스펙","USANSPEC","USANSPEC","USANSPEC","USANSPEC"]', 1)
-    i = s.index("</head>")
-    s = s[:i].rstrip("\n") + "\n" + mark("head", HEAD_CSS() + f'<link rel="stylesheet" href="{v("lab.css")}">') + "\n" + s[i:]
+    css = mark("head", HEAD_CSS() + f'<link rel="stylesheet" href="{v("lab.css")}">')
+    if n:
+        s = s.replace("\0", css, 1)
+    else:
+        i = s.index("</head>")
+        s = s[:i].rstrip("\n") + "\n" + css + "\n" + s[i:]
     s, n = re.subn(r"<body[^>]*>", f'<body class="lab lab-{c["kind"]}" data-page="{c["id"]}">', s, count=1)
     assert n == 1
     b = s.index("<body")
-    k = s.index("<script>(()=>{", b)
+    k = APP.search(s, b)
+    assert k, f"{p}: 실습 앱의 첫 <script> 를 찾지 못함"
+    k = k.start()
     top = bar('<button class="s-to" type="button" data-to-hub>요약·출처</button>')
     j = s.index(">", b) + 1
     s = s[:j] + mark("top", top) + s[j:k].rstrip("\n") + "\n" + mark("hub", hub(c) + PRE) + "\n" + s[k:]
@@ -382,10 +394,20 @@ def review():
         cycle_days=CYCLE, count=len(items), items=items), ensure_ascii=False, indent=1) + "\n")
 
 
+def check_ga():
+    """방문 측정이 빠진 페이지가 있으면 빌드를 실패시킨다. 측정 ID는 assets/site-config.js 한 곳에만 있다."""
+    m = re.search(r'^\s*ga4: "(G-[A-Z0-9]+)"', rd("assets/site-config.js"), re.M)
+    assert m, "assets/site-config.js 에 GA4 측정 ID가 없음"
+    pages = ["index.html", "guide/index.html"] + [f'cert/{c["id"]}/index.html' for c in CERTS] + [f'guide/{g["slug"]}/index.html' for g in G]
+    bad = [p for p in pages if any(rd(p).count(f'<script src="{v(j)}"></script>') != 1 for j in ("site-config.js", "site.js"))]
+    assert not bad, f"측정 스크립트가 없거나 겹친 페이지: {bad}"
+    return m.group(1)
+
+
 if __name__ == "__main__":
     for c in CERTS:
         cert_page(c)
     for g in G:
         guide_page(g)
     guide_index(); home(); review()
-    print(f"cert {len(CERTS):,} · guide {len(G):,} · home 1 · index 1 · review {len(CERTS) + len(G):,}")
+    print(f"GA4 {check_ga()} · cert {len(CERTS):,} · guide {len(G):,} · home 1 · index 1 · review {len(CERTS) + len(G):,}")

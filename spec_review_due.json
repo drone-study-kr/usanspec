@@ -93,6 +93,14 @@
      "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
     },
     {
+     "name": "국토교통부 고시 무인비행장치 조종자의 자격 및 전문교육기관 지정기준",
+     "url": "https://law.go.kr/LSW/flDownload.do?flSeq=151852227"
+    },
+    {
+     "name": "찾기쉬운 생활법령정보 드론 비행승인",
+     "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/3-1-1-5/parsed/content.view.html"
+    },
+    {
      "name": "항공안전법 제161조",
      "url": "https://www.law.go.kr/법령/항공안전법/제161조"
     },
@@ -209,7 +217,7 @@
    "effective_from": "2026-11-13",
    "effective_until": null,
    "check_due": "2027-03-31",
-   "basis": "항공안전법 2026년 11월 13일 시행본, 한국교통안전공단 교육 안내",
+   "basis": "항공안전법 2026년 11월 13일 시행본, 국토교통부 고시 제2025-185호, 한국교통안전공단 교육 안내",
    "sources": [
     {
      "name": "한국교통안전공단 초경량비행장치 조종교육교관과정",
@@ -218,6 +226,14 @@
     {
      "name": "한국교통안전공단 조종자 증명 시험 안내",
      "url": "https://lic.kotsa.or.kr/airtest/html.do?menu_idx=100"
+    },
+    {
+     "name": "국토교통부 고시 무인비행장치 조종자의 자격 및 전문교육기관 지정기준",
+     "url": "https://law.go.kr/LSW/flDownload.do?flSeq=151852227"
+    },
+    {
+     "name": "찾기쉬운 생활법령정보 드론 비행승인",
+     "url": "https://www.easylaw.go.kr/CSA/template/hwp/csm/1814/3-1-1-5/parsed/content.view.html"
     }
    ],
    "note": null
