@@ -7,7 +7,7 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag("js", new Date());
-    window.gtag("config", ga, { send_page_view: false });
+    window.gtag("config", ga);
     const s = D.createElement("script");
     s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + ga;
     D.head.append(s);
